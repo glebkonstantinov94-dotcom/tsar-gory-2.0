@@ -8,7 +8,7 @@
   :root{--bg:#05070e;--panel:#0c1524;--line:#26344d;--gold:#e8b85c;--cyan:#7ad8e8;--text:#eef3fb;--muted:#9aa8bf}
   *{box-sizing:border-box}
   body{margin:0;background:radial-gradient(900px 600px at 70% 0%,#0c1b2f,#05070e 60%);color:var(--text);font:16px/1.5 "Noto Sans",Arial,sans-serif}
-  .wrap{max-width:1100px;margin:0 auto;padding:40px 24px 80px}
+  .wrap{max-width:1000px;margin:0 auto;padding:40px 24px 100px}
   h1{font:700 38px/1.1 Montserrat,Arial;margin:0 0 8px;letter-spacing:-.02em}
   h2{font:700 22px/1.2 Montserrat,Arial;margin:34px 0 12px;color:var(--gold)}
   p{color:var(--muted);margin:8px 0}
@@ -25,63 +25,48 @@
   label.pick{display:flex;align-items:center;gap:10px;margin-top:12px;color:#d9e2f0;font-size:14px;cursor:pointer}
   input[type=radio]{accent-color:var(--gold);width:18px;height:18px}
   .footer{position:sticky;bottom:0;background:rgba(5,7,14,.92);backdrop-filter:blur(8px);border-top:1px solid var(--line);padding:14px 24px;margin-top:30px}
-  .footer .inner{max-width:1100px;margin:0 auto;display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap}
+  .footer .inner{max-width:1000px;margin:0 auto;display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap}
   #choice{font:700 18px Montserrat,Arial;color:var(--gold)}
   .btn{background:linear-gradient(180deg,rgba(232,184,92,.24),rgba(232,184,92,.08));border:1px solid var(--gold);color:#fff;border-radius:10px;padding:10px 18px;font:600 13px Montserrat,Arial;letter-spacing:.08em;cursor:pointer}
-  code{font-family:"Noto Sans Mono",monospace;font-size:12px;color:#c3f5fb}
 </style>
 </head>
 <body>
 <div class="wrap">
   <h1>Выбор голоса «Ориона»</h1>
-  <p>7 примеров, одна и та же фраза. Слушайте тембр, темп и разборчивость. Выберите один — он пойдёт в финальную озвучку.</p>
+  <p>Направление 01 сохранено. К нему добавлены ещё три мужских варианта: ниже, мягче и «документальнее».</p>
+
   <div class="note">
-    <b>Провайдер примеров:</b> Edge TTS (Microsoft). Ключ ElevenLabs есть, но API отдаёт
-    geo-restriction с этого IP. Если нужен именно ElevenLabs — понадобится VPN/прокси,
-    и я перегенерирую примеры. Для выбора тембра этих 7 примеров достаточно.
+    <b>Это синтетические голоса в шоу-манере, не клоны реальных людей.</b>
+    01 — Edge TTS, 02–04 — Silero TTS. ElevenLabs API с этого IP отдаёт
+    geo-restriction; если нужен именно он — потребуется VPN/прокси.
   </div>
 
-  <h2>Примеры</h2>
+  <h2>Варианты</h2>
   <div class="grid" id="grid">
     <div class="card" data-voice="01_dmitry">
-      <div class="top"><div><div class="name">01 · Дмитрий</div><div class="sub">русский, мужской · базовый</div></div><div class="tag">RU</div></div>
+      <div class="top"><div><div class="name">01 · Дмитрий</div><div class="sub">базовое направление · русский, мужской</div></div><div class="tag">BASE</div></div>
       <audio controls preload="none" src="01_dmitry/sample.mp3"></audio>
-      <label class="pick"><input type="radio" name="voice" value="01_dmitry"> выбрать этот голос</label>
+      <label class="pick"><input type="radio" name="voice" value="01_dmitry"> оставить этот голос</label>
     </div>
-    <div class="card" data-voice="02_svetlana">
-      <div class="top"><div><div class="name">02 · Светлана</div><div class="sub">русский, женский · для сравнения</div></div><div class="tag">RU</div></div>
-      <audio controls preload="none" src="02_svetlana/sample.mp3"></audio>
-      <label class="pick"><input type="radio" name="voice" value="02_svetlana"> выбрать этот голос</label>
+    <div class="card" data-voice="02_aidar">
+      <div class="top"><div><div class="name">02 · Айдар</div><div class="sub">ниже, увереннее · «документальный»</div></div><div class="tag">SILERO</div></div>
+      <audio controls preload="none" src="02_aidar/sample.mp3"></audio>
+      <label class="pick"><input type="radio" name="voice" value="02_aidar"> выбрать этот голос</label>
     </div>
-    <div class="card" data-voice="03_andrew">
-      <div class="top"><div><div class="name">03 · Эндрю</div><div class="sub">мультиязычный, тёплый, уверенный</div></div><div class="tag">MULTI</div></div>
-      <audio controls preload="none" src="03_andrew/sample.mp3"></audio>
-      <label class="pick"><input type="radio" name="voice" value="03_andrew"> выбрать этот голос</label>
+    <div class="card" data-voice="03_eugene">
+      <div class="top"><div><div class="name">03 · Евгений</div><div class="sub">мягче, спокойнее · «тёплый ведущий»</div></div><div class="tag">SILERO</div></div>
+      <audio controls preload="none" src="03_eugene/sample.mp3"></audio>
+      <label class="pick"><input type="radio" name="voice" value="03_eugene"> выбрать этот голос</label>
     </div>
-    <div class="card" data-voice="04_brian">
-      <div class="top"><div><div class="name">04 · Брайан</div><div class="sub">мультиязычный, спокойный, разговорный</div></div><div class="tag">MULTI</div></div>
-      <audio controls preload="none" src="04_brian/sample.mp3"></audio>
-      <label class="pick"><input type="radio" name="voice" value="04_brian"> выбрать этот голос</label>
-    </div>
-    <div class="card" data-voice="05_william">
-      <div class="top"><div><div class="name">05 · Уильям</div><div class="sub">мультиязычный, низкий</div></div><div class="tag">MULTI</div></div>
-      <audio controls preload="none" src="05_william/sample.mp3"></audio>
-      <label class="pick"><input type="radio" name="voice" value="05_william"> выбрать этот голос</label>
-    </div>
-    <div class="card" data-voice="06_giuseppe">
-      <div class="top"><div><div class="name">06 · Джузеппе</div><div class="sub">мультиязычный, мягкий</div></div><div class="tag">MULTI</div></div>
-      <audio controls preload="none" src="06_giuseppe/sample.mp3"></audio>
-      <label class="pick"><input type="radio" name="voice" value="06_giuseppe"> выбрать этот голос</label>
-    </div>
-    <div class="card" data-voice="07_hyunsu">
-      <div class="top"><div><div class="name">07 · Хёнсу</div><div class="sub">мультиязычный, ровный</div></div><div class="tag">MULTI</div></div>
-      <audio controls preload="none" src="07_hyunsu/sample.mp3"></audio>
-      <label class="pick"><input type="radio" name="voice" value="07_hyunsu"> выбрать этот голос</label>
+    <div class="card" data-voice="04_aidar_low">
+      <div class="top"><div><div class="name">04 · Айдар-низкий</div><div class="sub">тот же тембр, ниже и теплее · «шоу-ведущий»</div></div><div class="tag">SILERO+</div></div>
+      <audio controls preload="none" src="04_aidar_low/sample.mp3"></audio>
+      <label class="pick"><input type="radio" name="voice" value="04_aidar_low"> выбрать этот голос</label>
     </div>
   </div>
 
   <h2>Как выбрать</h2>
-  <p>Ориентируйтесь на: разборчивость на плохом динамике, отсутствие раздражения через 30 минут, правильные ударения в фамилиях и терминах, спокойный «бортовой» характер. Не выбирайте по одной короткой фразе — переслушайте 2–3 раза.</p>
+  <p>Слушайте 2–3 раза. Ориентир: разборчивость, спокойный «бортовой» характер, отсутствие раздражения через 30 минут, правильные ударения в фамилиях и терминах. 01 — самое близкое к тому направлению, которое понравилось; 02–04 — его вариации.</p>
 </div>
 
 <div class="footer"><div class="inner">
