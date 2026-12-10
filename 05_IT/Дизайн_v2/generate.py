@@ -166,7 +166,7 @@ page("01_открытие", opening)
 case = f"""
 <div class="glow" style="width:560px;height:560px;left:-160px;top:420px;background:rgba(210,160,80,.10)"></div>
 <div class="glow" style="width:520px;height:420px;left:1080px;top:-120px;background:rgba(60,160,200,.12)"></div>
-{top("АРХИВ · ПАПКА I","ИСПРАВЛЕННОМУ ВЕРИТЬ","00:45","ДО КОНЦА ДЕЛА",(4,4,8))}
+{top("ЭТАП 1 · КАРТОЧКА 05 / 08","ИСПРАВЛЕННОМУ ВЕРИТЬ","00:45","ДО КОНЦА КАРТОЧКИ",(4,4,8))}
 <div class="panel corners" style="left:64px;top:172px;width:460px;height:604px;padding:14px">
 <i></i><i></i><i></i><i></i>
 <div style="position:relative;width:100%;height:548px;overflow:hidden;border-radius:12px;background:#0a0f18">
@@ -176,7 +176,7 @@ case = f"""
 <div style="display:flex;justify-content:space-between;margin-top:12px;padding:0 4px"><div class="label">ПОРТРЕТ · ФОНД КАФЕДРЫ</div><div class="label" style="color:#e8b85c">05 / 08</div></div>
 </div>
 <div class="panel" style="left:560px;top:172px;width:976px;height:604px;padding:46px 56px">
-<div class="label" style="color:#e8b85c">ЛИЧНОЕ ДЕЛО · АРХИВ ЭКСПЕДИЦИИ</div>
+<div class="label" style="color:#e8b85c">КАРТОЧКА · БИОГРАФИЯ УЧЁНОГО</div>
 <div style="font:700 92px/0.95 Montserrat;letter-spacing:-.045em;margin-top:16px">НАСОНКИН</div>
 <div style="font:400 24px Noto Sans;color:#b9c6d9;margin-top:10px">Олег Сергеевич · заведующий кафедрой 1988–1993</div>
 <div style="height:1px;background:linear-gradient(90deg,#e8b85c66,transparent);margin:30px 0 26px"></div>
@@ -201,7 +201,7 @@ page("02_дело", case)
 reveal = f"""
 <div class="glow" style="width:560px;height:560px;left:-160px;top:420px;background:rgba(210,160,80,.10)"></div>
 <div class="glow" style="width:520px;height:420px;left:1080px;top:-120px;background:rgba(200,80,70,.12)"></div>
-{top("АРХИВ · ПАПКА I","ИСПРАВЛЕННОМУ ВЕРИТЬ","00:00","ВРЕМЯ ВЫШЛО",(4,4,8))}
+{top("ЭТАП 1 · КАРТОЧКА 01 / 08","ИСПРАВЛЕННОМУ ВЕРИТЬ","00:00","ВРЕМЯ ВЫШЛО",(4,4,8))}
 <div class="panel corners" style="left:64px;top:172px;width:430px;height:604px;padding:14px">
 <i></i><i></i><i></i><i></i>
 <div style="position:relative;width:100%;height:548px;overflow:hidden;border-radius:12px;background:#0a0f18">
@@ -211,7 +211,7 @@ reveal = f"""
 <div style="display:flex;justify-content:space-between;margin-top:12px;padding:0 4px"><div class="label">ПОРТРЕТ · ФОНД КАФЕДРЫ</div><div class="label" style="color:#e8b85c">01 / 08</div></div>
 </div>
 <div class="panel" style="left:530px;top:172px;width:1006px;height:604px;padding:42px 54px">
-<div class="label" style="color:#e8b85c">ЛИЧНОЕ ДЕЛО · РАСКРЫТИЕ</div>
+<div class="label" style="color:#e8b85c">КАРТОЧКА · РАСКРЫТИЕ</div>
 <div style="font:700 86px/0.95 Montserrat;letter-spacing:-.045em;margin-top:14px">ПАВЛОВ</div>
 <div style="font:400 23px Noto Sans;color:#b9c6d9;margin-top:8px">Иван Петрович · 1849–1936</div>
 <div style="height:1px;background:linear-gradient(90deg,#e8b85c66,transparent);margin:26px 0 22px"></div>
