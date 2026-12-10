@@ -1,0 +1,16 @@
+{
+  "provider": "elevenlabs",
+  "model": "eleven_multilingual_v2",
+  "voice_id": "REPLACE_WITH_CHOSEN_VOICE",
+  "language": "ru",
+  "output_format": "wav_48000",
+  "settings": {
+    "stability": 0.5,
+    "similarity_boost": 0.75,
+    "style": 0.0,
+    "use_speaker_boost": true
+  },
+  "loudness_lufs": -16,
+  "true_peak_db": -1,
+  "notes": "Ключ API хранить в .env, не в git. После voice casting заменить voice_id и сгенерировать все файлы."
+}

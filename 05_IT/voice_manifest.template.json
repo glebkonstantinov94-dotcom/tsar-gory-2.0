@@ -1,0 +1,3454 @@
+{
+  "version": "template-2.0",
+  "provider": "REPLACE",
+  "model": "REPLACE",
+  "voice_id": "REPLACE",
+  "generated_at": null,
+  "files": [
+    {
+      "cue_id": "s_0_01",
+      "kind": "script",
+      "text": "Проверка связи. Если вы меня слышите — поднимите руку. … Отлично. Я Орион, бортовой интеллект экспедиции. Сегодня я буду вашим голосом в этом зале.",
+      "text_sha256": "eb848f41c54610b4861476f87b8e78bde521e67251368cf76f6ebdc54a73aa89",
+      "audio": "audio/orion/s_0_01.wav",
+      "duration_ms": null,
+      "dynamic": false,
+      "slots": []
+    },
+    {
+      "cue_id": "s_0_02",
+      "kind": "script",
+      "text": "Оператор, проверьте таймеры. Нам понадобятся сорок пять секунд на дело, двадцать и шестьдесят на карточку, тридцать на задание и четыре времени в дуэлях: шестьдесят, тридцать, тридцать и девяносто.",
+      "text_sha256": "d80068b712f612dbaf151b63258cb0f776ec8dbe42fce27223dfec0e9c27a12d",
+      "audio": "audio/orion/s_0_02.wav",
+      "duration_ms": null,
+      "dynamic": false,
+      "slots": []
+    },
+    {
+      "cue_id": "s_0_03",
+      "kind": "script",
+      "text": "Жюри, проверка связи. Экипажи, проверьте карточки: A, B, C, D, E. Если карточки не подняты — сейчас самое время.",
+      "text_sha256": "46fb2fcce4e211241e7a3d1a18933ff71bba9c932f2f0586e120c9a12bb80f91",
+      "audio": "audio/orion/s_0_03.wav",
+      "duration_ms": null,
+      "dynamic": false,
+      "slots": []
+    },
+    {
+      "cue_id": "s_0_04",
+      "kind": "script",
+      "text": "Пять. Четыре. Три. Два. Один. Связь открыта. Начинаем.",
+      "text_sha256": "280e9a57c8caaf0b57293b662266035d5dd6a8cccc33259ba70e8b5edd5c22a4",
+      "audio": "audio/orion/s_0_04.wav",
+      "duration_ms": null,
+      "dynamic": false,
+      "slots": []
+    },
+    {
+      "cue_id": "s_0_10",
+      "kind": "script",
+      "text": "Земля — борту. Архив вскрыт. Внутри — четыре папки. В каждой — человек, портрет и одна ложь.",
+      "text_sha256": "7eb79542ae3a3604ad34903b1944af316526e349180b2b47a0fbdf1d647df9fc",
+      "audio": "audio/orion/s_0_10.wav",
+      "duration_ms": null,
+      "dynamic": false,
+      "slots": []
+    },
+    {
+      "cue_id": "s_0_11",
+      "kind": "script",
+      "text": "Почему ложь? Потому что архив писали люди. А люди путают даты, лица и заслуги. Иногда — случайно. Иногда — потому что очень хотят, чтобы история была красивее.",
+      "text_sha256": "19f572ef129afff5f991dd6ffdfa8aa8d9168b7480aefa7503a8ba49f2562765",
+      "audio": "audio/orion/s_0_11.wav",
+      "duration_ms": null,
+      "dynamic": false,
+      "slots": []
+    },
+    {
+      "cue_id": "s_0_12",
+      "kind": "script",
+      "text": "Я — Орион, бортовой интеллект экспедиции. Сегодня у нас шесть экипажей и пять этапов. Это не просто викторина. Это путешествие по архиву, который врёт.",
+      "text_sha256": "77a3d6c77b539eeb937544cf9a446bfc4d3c8d830b74c696be19a5229b1afe6e",
+      "audio": "audio/orion/s_0_12.wav",
+      "duration_ms": null,
+      "dynamic": false,
+      "slots": []
+    },
+    {
+      "cue_id": "s_0_13",
+      "kind": "script",
+      "text": "Смотрите на экран: шесть точек. После первого этапа останется пять. После второго — четыре. После третьего — три. После четвёртого — две. Одна станет вершиной.",
+      "text_sha256": "74c724ed27b0d43b93906b78a0704df6499ce381982b493408d9a76cd41b5232",
+      "audio": "audio/orion/s_0_13.wav",
+      "duration_ms": null,
+      "dynamic": false,
+      "slots": []
+    },
+    {
+      "cue_id": "s_0_14",
+      "kind": "script",
+      "text": "После каждого этапа один экипаж покидает экспедицию. Это решают не голоса и не симпатии, а баллы этапа. Если у двух команд равенство — смотрим общий счёт, затем задаём дополнительный вопрос.",
+      "text_sha256": "9d473e4f80c5898d4ed4ca19c4a726491da93f4b3ed487ed248a9c05fbaea545",
+      "audio": "audio/orion/s_0_14.wav",
+      "duration_ms": null,
+      "dynamic": false,
+      "slots": []
+    },
+    {
+      "cue_id": "s_0_15",
+      "kind": "script",
+      "text": "Выбывшие остаются в зале. Их позывные остаются в архиве, а баллы — в бортовом журнале. Это правило борта: мы не выключаем тех, кто уже был в экспедиции.",
+      "text_sha256": "cda0c7c9320009d62eec059ffbb33c1e00c542225ac8b0f56777172361b05913",
+      "audio": "audio/orion/s_0_15.wav",
+      "duration_ms": null,
+      "dynamic": false,
+      "slots": []
+    },
+    {
+      "cue_id": "s_0_16",
+      "kind": "script",
+      "text": "Финал считается с нуля. Всё, что было раньше, определяет, кто дошёл до вершины. Но победителя решает только последний сектор.",
+      "text_sha256": "02073fd17901a72ab07852a6d79348ace94de4c859202af162f15e0e1116cc14",
+      "audio": "audio/orion/s_0_16.wav",
+      "duration_ms": null,
+      "dynamic": false,
+      "slots": []
+    },
+    {
+      "cue_id": "s_0_17",
+      "kind": "script",
+      "text": "И ещё одно. Я не буду вас жалеть. Будет сложно. Но будет понятно: если вы не поняли правило — спросите меня в открытом канале. Если не поняли задание — переспросите. Лучше потратить десять секунд, чем сорок пять.",
+      "text_sha256": "273aeac97eb766df200e4187562c01184fa45503488a7c0e281a3ac030bc97f0",
+      "audio": "audio/orion/s_0_17.wav",
+      "duration_ms": null,
+      "dynamic": false,
+      "slots": []
+    },
+    {
+      "cue_id": "s_0_20",
+      "kind": "script",
+      "text": "Экипаж «[НАЗВАНИЕ]». Капитан — [ИМЯ]. Шесть человек, которые уже вскрыли свой первый конверт. Посмотрим, что они найдут.",
+      "text_sha256": "4ac7bcd6c69525476050ef61963b44f0891435694f8d73327a3881e074e6a96c",
+      "audio": "audio/orion/s_0_20.wav",
+      "duration_ms": null,
+      "dynamic": true,
+      "slots": [
+        "ИМЯ",
+        "НАЗВАНИЕ"
+      ]
+    },
+    {
+      "cue_id": "s_0_21",
+      "kind": "script",
+      "text": "Экипаж «[НАЗВАНИЕ]». Капитан — [ИМЯ]. Они говорят, что готовы. Проверим.",
+      "text_sha256": "af51ce74a23faeb5a307564eae7f598c3e13a5627021617aea98fdfd19a76c94",
+      "audio": "audio/orion/s_0_21.wav",
+      "duration_ms": null,
+      "dynamic": true,
+      "slots": [
+        "ИМЯ",
+        "НАЗВАНИЕ"
+      ]
+    },
+    {
+      "cue_id": "s_0_22",
+      "kind": "script",
+      "text": "Экипаж «[НАЗВАНИЕ]». Капитан — [ИМЯ]. В архиве есть дела, которые сломали не одного человека. Посмотрим, как они справятся.",
+      "text_sha256": "140657d1c4e6e7a40f7418848a77bb018134e33a8b72640fc0eca8cace7b8173",
+      "audio": "audio/orion/s_0_22.wav",
+      "duration_ms": null,
+      "dynamic": true,
+      "slots": [
+        "ИМЯ",
+        "НАЗВАНИЕ"
+      ]
+    },
+    {
+      "cue_id": "s_0_23",
+      "kind": "script",
+      "text": "Экипаж «[НАЗВАНИЕ]». Капитан — [ИМЯ]. Их стратегия — не угадывать, а доказывать. Хорошая стратегия.",
+      "text_sha256": "41aa627f7ea5a5d340ef95573114b1247270dae4e48ef3fe4997d2491ab998a5",
+      "audio": "audio/orion/s_0_23.wav",
+      "duration_ms": null,
+      "dynamic": true,
+      "slots": [
+        "ИМЯ",
+        "НАЗВАНИЕ"
+      ]
+    },
+    {
+      "cue_id": "s_0_24",
+      "kind": "script",
+      "text": "Экипаж «[НАЗВАНИЕ]». Капитан — [ИМЯ]. Они уже знают, что архив врёт. Осталось понять, где именно.",
+      "text_sha256": "f117225cd3223e2ea402b1e3f46267adb2115c787723bd6b0719296cd4be1338",
+      "audio": "audio/orion/s_0_24.wav",
+      "duration_ms": null,
+      "dynamic": true,
+      "slots": [
+        "ИМЯ",
+        "НАЗВАНИЕ"
+      ]
+    },
+    {
+      "cue_id": "s_0_25",
+      "kind": "script",
+      "text": "Экипаж «[НАЗВАНИЕ]». Капитан — [ИМЯ]. Шестой экипаж. Не самый громкий — и это может быть преимуществом.",
+      "text_sha256": "8bdd9adf587362241a11dc95e5b18612c5687856f4cd59c585ca70fc65695b6e",
+      "audio": "audio/orion/s_0_25.wav",
+      "duration_ms": null,
+      "dynamic": true,
+      "slots": [
+        "ИМЯ",
+        "НАЗВАНИЕ"
+      ]
+    },
+    {
+      "cue_id": "s_0_30",
+      "kind": "script",
+      "text": "Правила простые. Я задаю вопрос — вы отвечаете. Жюри считает баллы. Если ответ спорный — жюри решает. Если я молчу — значит, вы в эфире.",
+      "text_sha256": "08569844992239db4b378686332366e17aa598752a3fa00e06a2cb2ed22fc277",
+      "audio": "audio/orion/s_0_30.wav",
+      "duration_ms": null,
+      "dynamic": false,
+      "slots": []
+    },
+    {
+      "cue_id": "s_0_31",
+      "kind": "script",
+      "text": "Подсказки стоят баллы. Это не запрещено и не стыдно. Это честная сделка: вы покупаете время, но платите баллами.",
+      "text_sha256": "61d8e6b25b83c4cb5e5615de6f916beefeaf13c3075e64bc3ecd69ba88016706",
+      "audio": "audio/orion/s_0_31.wav",
+      "duration_ms": null,
+      "dynamic": false,
+      "slots": []
+    },
+    {
+      "cue_id": "s_0_32",
+      "kind": "script",
+      "text": "Спорные ответы не решаются криком. Ведущий передаёт их экспертной комиссии. Решение жюри окончательное.",
+      "text_sha256": "55b1a5131cd456d30fa45a8619f763415cc38560e704037b1fa32a1442901927",
+      "audio": "audio/orion/s_0_32.wav",
+      "duration_ms": null,
+      "dynamic": false,
+      "slots": []
+    },
+    {
+      "cue_id": "s_0_33",
+      "kind": "script",
+      "text": "Вопросы мне — в окнах открытого канала. Если ответа нет в моей базе, я не буду придумывать. Я скажу: это к экспертной комиссии или организаторам.",
+      "text_sha256": "eed704c00e8658d9d6eb52a377fcd480d5ca9b682fbae792702f9365c3a767b2",
+      "audio": "audio/orion/s_0_33.wav",
+      "duration_ms": null,
+      "dynamic": false,
+      "slots": []
+    },
+    {
+      "cue_id": "s_0_40",
+      "kind": "script",
+      "text": "Три минуты открытого канала. Обращайтесь: «Орион, …». Я отвечаю по утверждённой базе. Если вопроса там нет — передаю экспертной комиссии.",
+      "text_sha256": "a2c4819ddd47540287d9f172dc3d134330d0cee10b6b167f8330bb57485f3571",
+      "audio": "audio/orion/s_0_40.wav",
+      "duration_ms": null,
+      "dynamic": false,
+      "slots": []
+    },
+    {
+      "cue_id": "s_0_41",
+      "kind": "script",
+      "text": "К сожалению, я не могу ответить на ваш запрос. Обратитесь к экспертной комиссии или к организаторам олимпиады.",
+      "text_sha256": "7a6191a9c3196780addfcaae38e4a60a2630398cce60ae1d68f979b0fb9dd677",
+      "audio": "audio/orion/s_0_41.wav",
+      "duration_ms": null,
+      "dynamic": false,
+      "slots": []
+    },
+    {
+      "cue_id": "s_0_42",
+      "kind": "script",
+      "text": "Канал закрыт. Этап первый.",
+      "text_sha256": "eaa5e228621fd471aa05adc040a84815d585b9545710e4cca4b67f0680646d5b",
+      "audio": "audio/orion/s_0_42.wav",
+      "duration_ms": null,
+      "dynamic": false,
+      "slots": []
+    },
+    {
+      "cue_id": "s_1_00",
+      "kind": "script",
+      "text": "Первая папка. «Исправленному верить». Перед вами восемь личных дел людей, которые создали патофизиологию. В каждом — биография, портрет и награды. Одна деталь — ложь.",
+      "text_sha256": "103bf4f88020dce1ecac90f26823d83d6345c1303eaf2631fafb3ea95d708b26",
+      "audio": "audio/orion/s_1_00.wav",
+      "duration_ms": null,
+      "dynamic": false,
+      "slots": []
+    },
+    {
+      "cue_id": "s_1_01",
+      "kind": "script",
+      "text": "Почему это важно? Потому что наука — это не только формулы. Это люди, их ошибки и их время. Если вы не знаете, кто что открыл, вы не поймёте, откуда взялась сегодняшняя медицина.",
+      "text_sha256": "f95f37298e69bfa95cc37458c7ad94440b15feb9fcc56b41ca63dd5aa95c1655",
+      "audio": "audio/orion/s_1_01.wav",
+      "duration_ms": null,
+      "dynamic": false,
+      "slots": []
+    },
+    {
+      "cue_id": "s_1_02",
+      "kind": "script",
+      "text": "Как играть? На дело — сорок пять секунд. Если вы точно исправляете ошибку — три балла. Если находите место ошибки, но не формулируете — один балл. Если мимо — ноль.",
+      "text_sha256": "9f921b3f31e3f2f9007092dc77c2cb8f96156b416009fbb9c0600947f30bc871",
+      "audio": "audio/orion/s_1_02.wav",
+      "duration_ms": null,
+      "dynamic": false,
+      "slots": []
+    },
+    {
+      "cue_id": "s_1_03",
+      "kind": "script",
+      "text": "У вас две подсказки. Каждая стоит один балл. Это как купить время: вы платите, но не проваливаетесь.",
+      "text_sha256": "c7a32316735fcaea2ffb51b434951b93e6da9b909e38d2986aee2ea57787605a",
+      "audio": "audio/orion/s_1_03.wav",
+      "duration_ms": null,
+      "dynamic": false,
+      "slots": []
+    },
+    {
+      "cue_id": "s_1_04",
+      "kind": "script",
+      "text": "Если экипаж не справился, следующий может перехватить. Тридцать секунд и один балл за место ошибки. Это шанс для тех, кто слушает.",
+      "text_sha256": "f2804f3ace8a579e2ca50e8fa65a3514a3233311979b34dcab50e4d5b11ae9c8",
+      "audio": "audio/orion/s_1_04.wav",
+      "duration_ms": null,
+      "dynamic": false,
+      "slots": []
+    },
+    {
+      "cue_id": "s_1_05",
+      "kind": "script",
+      "text": "Последнее дело — со ставкой. Команда с наименьшим счётом после седьмого дела может поставить до трёх баллов. Победа удваивает. Это качели: можно взлететь, можно упасть.",
+      "text_sha256": "095837bcb0ee853450cb44a7acea134f0f6fccc5084bba6a95e6fda7aa8898a0",
+      "audio": "audio/orion/s_1_05.wav",
+      "duration_ms": null,
+      "dynamic": false,
+      "slots": []
+    },
+    {
+      "cue_id": "s_1_06",
+      "kind": "script",
+      "text": "Дела 01–06 — по жеребьёвке, по одному на экипаж. Дело 07 — перехват. Дело 08 — ставка для команды с наименьшим счётом. Порядок объявит оператор.",
+      "text_sha256": "5c7eaa00255133b54642c38b9f148b186fe5d7733687cce0015710c26f62ad11",
+      "audio": "audio/orion/s_1_06.wav",
+      "duration_ms": null,
+      "dynamic": false,
+      "slots": []
+    },
+    {
+      "cue_id": "s_1_10",
+      "kind": "script",
+      "text": "Первое дело — Иван Петрович Павлов. Он сделал физиологию экспериментальной: изучал пищеварение, условные рефлексы, вторую сигнальную систему. Перед вами его личное дело. Одна деталь — ложь. Найдите её за сорок пять секунд. Время пошло.",
+      "text_sha256": "7672acf2e5e0adac4eae0e2f046e1b636e8435103487642d1ec8e566a8dfe334",
+      "audio": "audio/orion/s_1_10.wav",
+      "duration_ms": null,
+      "dynamic": false,
+      "slots": []
+    },
+    {
+      "cue_id": "s_1_11",
+      "kind": "script",
+      "text": "Второе дело — Илья Ильич Мечников. Он открыл фагоцитоз, наблюдая за подвижными клетками морской звезды. Перед вами его дело. Одна деталь — ложь. Сорок пять секунд. Время пошло.",
+      "text_sha256": "98308f5a096672592c7e20b3b302b0dd66cd87bd5339c654b328ecd17d8051ab",
+      "audio": "audio/orion/s_1_11.wav",
+      "duration_ms": null,
+      "dynamic": false,
+      "slots": []
+    },
+    {
+      "cue_id": "s_1_12",
+      "kind": "script",
+      "text": "Третье дело — Николай Иванович Пирогов. Военный хирург, который изменил поле боя: сортировка раненых, гипсовая повязка, наркоз в полевых условиях. В деле одна ошибка. Сорок пять секунд. Время пошло.",
+      "text_sha256": "56a303fc8fe819b351b3c2c9f2f7df5b4056dd7ad08f1b1d79e743da2909f650",
+      "audio": "audio/orion/s_1_12.wav",
+      "duration_ms": null,
+      "dynamic": false,
+      "slots": []
+    },
+    {
+      "cue_id": "s_1_13",
+      "kind": "script",
+      "text": "Четвёртое дело — Иоаким Романович Петров. Он изучал кислородное голодание, патологию кровообращения и травматический шок. В деле одна ошибка. Сорок пять секунд. Время пошло.",
+      "text_sha256": "ac1382b879adf442413b0688f5a6d543092a77eb49ab794fb4e53aa177fb9163",
+      "audio": "audio/orion/s_1_13.wav",
+      "duration_ms": null,
+      "dynamic": false,
+      "slots": []
+    },
+    {
+      "cue_id": "s_1_14",
+      "kind": "script",
+      "text": "Пятое дело — Олег Сергеевич Насонкин. Заведующий кафедрой в 1988–1993 годах, генерал-лейтенант медицинской службы. В деле одна ошибка. Сорок пять секунд. Время пошло.",
+      "text_sha256": "49a797634a79738e65defe3be7db59bfb15a8b744e519dbc21a9f8bd25119317",
+      "audio": "audio/orion/s_1_14.wav",
+      "duration_ms": null,
+      "dynamic": false,
+      "slots": []
+    },
+    {
+      "cue_id": "s_1_15",
+      "kind": "script",
+      "text": "Шестое дело — Николай Николаевич Аничков. Создатель холестериновой теории атеросклероза, президент АМН СССР. В деле одна ошибка. Сорок пять секунд. Время пошло.",
+      "text_sha256": "6316697631195af10fb5f9df244f4da29f890620c4541d56d78060f17b67ad0c",
+      "audio": "audio/orion/s_1_15.wav",
+      "duration_ms": null,
+      "dynamic": false,
+      "slots": []
+    },
+    {
+      "cue_id": "s_1_16",
+      "kind": "script",
+      "text": "Седьмое дело — Виктор Константинович Кулагин. Специалист по патофизиологии шоковых состояний. Это перехват: отвечает первый экипаж, который поднимет карточку. Тридцать секунд. Время пошло.",
+      "text_sha256": "62f7070c27fa15a4249f6f298f1b82faf486af6d7a241ab68285306fdd8adc56",
+      "audio": "audio/orion/s_1_16.wav",
+      "duration_ms": null,
+      "dynamic": false,
+      "slots": []
+    },
+    {
+      "cue_id": "s_1_17",
+      "kind": "script",
+      "text": "Восьмое дело — Сергей Петрович Боткин. Создатель первой российской терапевтической школы, автор «болезни Боткина». В деле одна ошибка: в записи или на портрете. Это дело со ставкой. Экипаж [N], сколько ставите? До трёх.",
+      "text_sha256": "54d9befb32be4371d81cdc3f5ba8aad98a21cca4ff8aa08bf3256b30a6ad642b",
+      "audio": "audio/orion/s_1_17.wav",
+      "duration_ms": null,
+      "dynamic": true,
+      "slots": [
+        "N"
+      ]
+    },
+    {
+      "cue_id": "s_1_18",
+      "kind": "script",
+      "text": "Ставка принята. Сорок пять секунд. Время пошло.",
+      "text_sha256": "5fca121f9f631e92335708c553b6da15306b8cfbab2c32780a5f98e5148955e8",
+      "audio": "audio/orion/s_1_18.wav",
+      "duration_ms": null,
+      "dynamic": false,
+      "slots": []
+    },
+    {
+      "cue_id": "s_1_20",
+      "kind": "script",
+      "text": "Тридцать секунд. Если вы нашли ошибку — не молчите, начинайте формулировать.",
+      "text_sha256": "01b63c2238033708d714414c0bd9be7ada1dd44b7b9b2a51d2a81a6d394e598d",
+      "audio": "audio/orion/s_1_20.wav",
+      "duration_ms": null,
+      "dynamic": false,
+      "slots": []
+    },
+    {
+      "cue_id": "s_1_21",
+      "kind": "script",
+      "text": "Десять секунд. Пора решать.",
+      "text_sha256": "c0452787638b9fc97130b7384d4dbfc031f6d0ebb493f65630599fcba25d25ac",
+      "audio": "audio/orion/s_1_21.wav",
+      "duration_ms": null,
+      "dynamic": false,
+      "slots": []
+    },
+    {
+      "cue_id": "s_1_22",
+      "kind": "script",
+      "text": "Время. Ответ.",
+      "text_sha256": "bb81ccc79af51a72976b17c9705bac4ddb6b33fe7fc3e819322c67ffdc1a858e",
+      "audio": "audio/orion/s_1_22.wav",
+      "duration_ms": null,
+      "dynamic": false,
+      "slots": []
+    },
+    {
+      "cue_id": "s_1_25",
+      "kind": "script",
+      "text": "Перехват. Экипаж [N], у вас тридцать секунд. Один балл за верное место ошибки. Если назовёте точную формулировку — жюри решит, добавить ли ещё.",
+      "text_sha256": "31d842a609c35b96f883ca7a9fb095987de05be73eddeb46f816b7a7301e3f9f",
+      "audio": "audio/orion/s_1_25.wav",
+      "duration_ms": null,
+      "dynamic": true,
+      "slots": [
+        "N"
+      ]
+    },
+    {
+      "cue_id": "s_1_26",
+      "kind": "script",
+      "text": "Ставка. Экипаж [N], сколько ставите? До трёх. Ставка принята. Помните: победа удваивает, ошибка — забирает.",
+      "text_sha256": "08dcd721ff2a755e2eb72d524d92564e80cc82a6dc309483888a5d4d235866f8",
+      "audio": "audio/orion/s_1_26.wav",
+      "duration_ms": null,
+      "dynamic": true,
+      "slots": [
+        "N"
+      ]
+    },
+    {
+      "cue_id": "s_1_h01a",
+      "kind": "script",
+      "text": "Подсказка первая. Ошибка в тексте. Минус один.",
+      "text_sha256": "3470698e74fdb26af9182c1f72bd58f83aaa7375cf33cb0d9aab665ab766af75",
+      "audio": "audio/orion/s_1_h01a.wav",
+      "duration_ms": null,
+      "dynamic": false,
+      "slots": []
+    },
+    {
+      "cue_id": "s_1_h01b",
+      "kind": "script",
+      "text": "Подсказка вторая. Год и премия верны. Неверно — за что именно. Минус один.",
+      "text_sha256": "e2b806cbb3dc53f283bad9dd18ca32055a1556be0b2d30ed5b234889c4fee6bd",
+      "audio": "audio/orion/s_1_h01b.wav",
+      "duration_ms": null,
+      "dynamic": false,
+      "slots": []
+    },
+    {
+      "cue_id": "s_1_h02a",
+      "kind": "script",
+      "text": "Подсказка первая. Ошибка в тексте. Минус один.",
+      "text_sha256": "3470698e74fdb26af9182c1f72bd58f83aaa7375cf33cb0d9aab665ab766af75",
+      "audio": "audio/orion/s_1_h02a.wav",
+      "duration_ms": null,
+      "dynamic": false,
+      "slots": []
+    },
+    {
+      "cue_id": "s_1_h02b",
+      "kind": "script",
+      "text": "Подсказка вторая. Фамилия есть, но это другой лауреат. Минус один.",
+      "text_sha256": "8ff7000eec7da22d3dcbd661e364d00daf569394b730d822ebb5225371004e7b",
+      "audio": "audio/orion/s_1_h02b.wav",
+      "duration_ms": null,
+      "dynamic": false,
+      "slots": []
+    },
+    {
+      "cue_id": "s_1_h03a",
+      "kind": "script",
+      "text": "Подсказка первая. Ошибка в тексте. Минус один.",
+      "text_sha256": "3470698e74fdb26af9182c1f72bd58f83aaa7375cf33cb0d9aab665ab766af75",
+      "audio": "audio/orion/s_1_h03a.wav",
+      "duration_ms": null,
+      "dynamic": false,
+      "slots": []
+    },
+    {
+      "cue_id": "s_1_h03b",
+      "kind": "script",
+      "text": "Подсказка вторая. Добавьте два слова — и всё станет верно. Минус один.",
+      "text_sha256": "29a5f2848ae953dc3b29bd7e406b7945e975b14867e787d0456dc7b5aded5d7c",
+      "audio": "audio/orion/s_1_h03b.wav",
+      "duration_ms": null,
+      "dynamic": false,
+      "slots": []
+    },
+    {
+      "cue_id": "s_1_h04a",
+      "kind": "script",
+      "text": "Подсказка первая. Ошибка в тексте. Минус один.",
+      "text_sha256": "3470698e74fdb26af9182c1f72bd58f83aaa7375cf33cb0d9aab665ab766af75",
+      "audio": "audio/orion/s_1_h04a.wav",
+      "duration_ms": null,
+      "dynamic": false,
+      "slots": []
+    },
+    {
+      "cue_id": "s_1_h04b",
+      "kind": "script",
+      "text": "Подсказка вторая. В записи два разных учёных склеены в одного. Минус один.",
+      "text_sha256": "5f1d88c64f7747914368a430c5bf3f4883fd6c5a8ccb59a5dea120db07ee2baa",
+      "audio": "audio/orion/s_1_h04b.wav",
+      "duration_ms": null,
+      "dynamic": false,
+      "slots": []
+    },
+    {
+      "cue_id": "s_1_h05a",
+      "kind": "script",
+      "text": "Подсказка первая. Сверьте запись с портретом. Минус один.",
+      "text_sha256": "82e845d030f5f63c0e5df1d88720d4f82709ef3349230646f6553d53125d596d",
+      "audio": "audio/orion/s_1_h05a.wav",
+      "duration_ms": null,
+      "dynamic": false,
+      "slots": []
+    },
+    {
+      "cue_id": "s_1_h05b",
+      "kind": "script",
+      "text": "Подсказка вторая. Сосчитайте звёзды и их размер. Минус один.",
+      "text_sha256": "187b7a7f4a77edb2c8f4ce205bd1fbab0f30e8b82ccc55520c7872a25585827a",
+      "audio": "audio/orion/s_1_h05b.wav",
+      "duration_ms": null,
+      "dynamic": false,
+      "slots": []
+    },
+    {
+      "cue_id": "s_1_h06a",
+      "kind": "script",
+      "text": "Подсказка первая. Ошибка на портрете. Минус один.",
+      "text_sha256": "c444d8a089e3e73b95394e001a3a874c9326d99d0e431fb32c888c8ed12c50bb",
+      "audio": "audio/orion/s_1_h06a.wav",
+      "duration_ms": null,
+      "dynamic": false,
+      "slots": []
+    },
+    {
+      "cue_id": "s_1_h06b",
+      "kind": "script",
+      "text": "Подсказка вторая. Присмотритесь к очкам. Минус один.",
+      "text_sha256": "0af52f29e4298aa85155d04ee610f50e943b18c71c91ac0f1f9ea1f6769690d1",
+      "audio": "audio/orion/s_1_h06b.wav",
+      "duration_ms": null,
+      "dynamic": false,
+      "slots": []
+    },
+    {
+      "cue_id": "s_1_h07a",
+      "kind": "script",
+      "text": "Подсказка первая. Ошибка на портрете. Минус один.",
+      "text_sha256": "c444d8a089e3e73b95394e001a3a874c9326d99d0e431fb32c888c8ed12c50bb",
+      "audio": "audio/orion/s_1_h07a.wav",
+      "duration_ms": null,
+      "dynamic": false,
+      "slots": []
+    },
+    {
+      "cue_id": "s_1_h07b",
+      "kind": "script",
+      "text": "Подсказка вторая. Где знак, а где планки. Минус один.",
+      "text_sha256": "3da65f9e4112d881e14b535605b60410cf5f30ef4a89b09abf70237d1abaadd4",
+      "audio": "audio/orion/s_1_h07b.wav",
+      "duration_ms": null,
+      "dynamic": false,
+      "slots": []
+    },
+    {
+      "cue_id": "s_1_h08a",
+      "kind": "script",
+      "text": "Подсказка первая. Ошибка на фотографии. Минус один.",
+      "text_sha256": "2adf1535a3fb4e5803758d7903bce00721f3a3000e65bdaff384ddac693dbf0f",
+      "audio": "audio/orion/s_1_h08a.wav",
+      "duration_ms": null,
+      "dynamic": false,
+      "slots": []
+    },
+    {
+      "cue_id": "s_1_h08b",
+      "kind": "script",
+      "text": "Подсказка вторая. Человек на портрете — тоже великий, но не он. Минус один.",
+      "text_sha256": "ec43a18679e85f6ec2c219bdf074606d748197b183cea2d2dec1cfa2a3f925de",
+      "audio": "audio/orion/s_1_h08b.wav",
+      "duration_ms": null,
+      "dynamic": false,
+      "slots": []
+    },
+    {
+      "cue_id": "s_1_30",
+      "kind": "script",
+      "text": "Верно: Нобелевская премия 1904 года — за физиологию пищеварения. Павлов изучал желудочные железы и механизмы отделения желудочного сока. Учение о высшей нервной деятельности — более поздний и самый известный вклад, но премии за него не давали. Архив склеил два факта.",
+      "text_sha256": "bc436b9ec23bce590a47df238918a6f3f4d467714da63524f968b1a3b1f6a886",
+      "audio": "audio/orion/s_1_30.wav",
+      "duration_ms": null,
+      "dynamic": false,
+      "slots": []
+    },
+    {
+      "cue_id": "s_1_31",
+      "kind": "script",
+      "text": "Верно: в 1908 году Мечников разделил премию с Паулем Эрлихом — за работы по иммунитету. Роберт Кох получил премию раньше, в 1905 году, за туберкулёз. В деле подставлена фамилия другого лауреата.",
+      "text_sha256": "436c00a05acf545bbc72d488905b4ecdcfc063184eb095d5604f95531b7c3503",
+      "audio": "audio/orion/s_1_31.wav",
+      "duration_ms": null,
+      "dynamic": false,
+      "slots": []
+    },
+    {
+      "cue_id": "s_1_32",
+      "kind": "script",
+      "text": "Верно: Пирогов первым применил эфирный наркоз в полевых условиях, в 1847 году. Первым в мире был Уильям Мортон, Бостон, 1846. Пирогов не был первым на планете — он был первым на войне.",
+      "text_sha256": "11f405a310fa118e9a7c19efdf8bb85623bf076aae18cbb01be1d91c051e349d",
+      "audio": "audio/orion/s_1_32.wav",
+      "duration_ms": null,
+      "dynamic": false,
+      "slots": []
+    },
+    {
+      "cue_id": "s_1_33",
+      "kind": "script",
+      "text": "Верно: учение о парабиозе создал Николай Евгеньевич Введенский, ученик Сеченова. Петров занимался кислородным голоданием и патологией кровообращения. В записи два учёных склеены в одного.",
+      "text_sha256": "a16b0ac2be9675308a17eaafb6455fe4e4289d8e9c68143f9d16e82455a549e2",
+      "audio": "audio/orion/s_1_33.wav",
+      "duration_ms": null,
+      "dynamic": false,
+      "slots": []
+    },
+    {
+      "cue_id": "s_1_34",
+      "kind": "script",
+      "text": "Верно: генерал-лейтенант медицинской службы носит три генеральские звезды. На портрете — четыре малые звезды, капитанские. Запись верна; ошибка в изображении.",
+      "text_sha256": "2250195b2653d02254973fbb70a30172cfcb65d796122dcaa6fd8f39d3f1de79",
+      "audio": "audio/orion/s_1_34.wav",
+      "duration_ms": null,
+      "dynamic": false,
+      "slots": []
+    },
+    {
+      "cue_id": "s_1_35",
+      "kind": "script",
+      "text": "Верно: подлинный портрет — в круглых тёмных очках. В деле оправа заменена на прямоугольную металлическую. Лицо, мундир и награды совпадают; ошибка в очках.",
+      "text_sha256": "8badf7bf76e8dbe921cc1b7a338e110f7eb0d488fe7ccba222199492ff374e7a",
+      "audio": "audio/orion/s_1_35.wav",
+      "duration_ms": null,
+      "dynamic": false,
+      "slots": []
+    },
+    {
+      "cue_id": "s_1_36",
+      "kind": "script",
+      "text": "Верно: знак об окончании Военно-медицинской академии носится справа, планки — слева. На портрете они поменялись сторонами: изображение отражено по горизонтали. Зеркальна и застёжка мундира.",
+      "text_sha256": "32f4f3946cb976cf74eb3f5e5ee65d32878923bf6000cddb8f4c3256307266c9",
+      "audio": "audio/orion/s_1_36.wav",
+      "duration_ms": null,
+      "dynamic": false,
+      "slots": []
+    },
+    {
+      "cue_id": "s_1_37",
+      "kind": "script",
+      "text": "Верно: на портрете — Иван Михайлович Сеченов, «отец русской физиологии». Сеченов и Боткин — современники, оба с бородой и в сюртуке, поэтому их легко перепутать. Но Сеченов — физиолог, автор «Рефлексов головного мозга»; Боткин — терапевт и создатель клинической школы.",
+      "text_sha256": "4432c704802d4ac96e410deb9e627693727bb51d7b06d674d3f652208aed5b02",
+      "audio": "audio/orion/s_1_37.wav",
+      "duration_ms": null,
+      "dynamic": false,
+      "slots": []
+    },
+    {
+      "cue_id": "s_1_40",
+      "kind": "script",
+      "text": "Три балла. Точное исправление. Жюри фиксирует.",
+      "text_sha256": "2b285efb5fe61e3f18d4a0d7bdf74e5d469d41e76e13727601962f3f97f44b71",
+      "audio": "audio/orion/s_1_40.wav",
+      "duration_ms": null,
+      "dynamic": false,
+      "slots": []
+    },
+    {
+      "cue_id": "s_1_41",
+      "kind": "script",
+      "text": "Один балл. Место ошибки найдено. Точная формулировка — на экране.",
+      "text_sha256": "f8ad4b394d2b8fdffdc05d137113a009424674acfb26cc9524324906240c497a",
+      "audio": "audio/orion/s_1_41.wav",
+      "duration_ms": null,
+      "dynamic": false,
+      "slots": []
+    },
+    {
+      "cue_id": "s_1_42",
+      "kind": "script",
+      "text": "Ноль. Ответ не принят. Верная формулировка — на экране. Не расстраивайтесь: впереди ещё семь дел.",
+      "text_sha256": "1160509cad26625dae28736c1eedd5c226b201e68caecb162322b84d9a7ff84f",
+      "audio": "audio/orion/s_1_42.wav",
+      "duration_ms": null,
+      "dynamic": false,
+      "slots": []
+    },
+    {
+      "cue_id": "s_1_43",
+      "kind": "script",
+      "text": "Ставка сыграла. Удвоение. Иногда риск — единственный способ догнать.",
+      "text_sha256": "29af19a8d504d31be4551058dcbd3215e6d29b52f91afec076a4b8f0aca9ba55",
+      "audio": "audio/orion/s_1_43.wav",
+      "duration_ms": null,
+      "dynamic": false,
+      "slots": []
+    },
+    {
+      "cue_id": "s_1_44",
+      "kind": "script",
+      "text": "Ставка не сыграла. Минус ставка. Это больно, но честно: вы знали, на что шли.",
+      "text_sha256": "3c27625b64cf7e3561ce5e291296bf187730bc19b6ac2d84b29189e2909c8578",
+      "audio": "audio/orion/s_1_44.wav",
+      "duration_ms": null,
+      "dynamic": false,
+      "slots": []
+    },
+    {
+      "cue_id": "s_1_50",
+      "kind": "script",
+      "text": "Этап первый завершён. Жюри посчитало баллы. Сейчас мы узнаем, кто продолжит путь.",
+      "text_sha256": "0edfedb0907be02feaa9b23c70cafc3a275a56c4d29c0fb4c01f4cf632252158",
+      "audio": "audio/orion/s_1_50.wav",
+      "duration_ms": null,
+      "dynamic": false,
+      "slots": []
+    },
+    {
+      "cue_id": "s_1_51",
+      "kind": "script",
+      "text": "Экспедицию покидает экипаж [N].",
+      "text_sha256": "37e699a5710e6f96c29844337f84a4d2bb60f9fc75f32a5f747ee40652c90d13",
+      "audio": "audio/orion/s_1_51.wav",
+      "duration_ms": null,
+      "dynamic": true,
+      "slots": [
+        "N"
+      ]
+    },
+    {
+      "cue_id": "s_1_52",
+      "kind": "script",
+      "text": "Это не конец. Вы остаётесь в зале, ваши баллы — в архиве, а ваши ответы уже стали частью истории. Аплодисменты.",
+      "text_sha256": "7af12b182fb584007483823b59ab8b2535caf45fc1b6d7b6060d0b6a7d625e29",
+      "audio": "audio/orion/s_1_52.wav",
+      "duration_ms": null,
+      "dynamic": false,
+      "slots": []
+    },
+    {
+      "cue_id": "s_1_53",
+      "kind": "script",
+      "text": "Пять экипажей продолжают путь. Впереди — вторая папка.",
+      "text_sha256": "877f9e1d73f1502647078cbe815b3df3bce8f3301690ce494150aebce4c98364",
+      "audio": "audio/orion/s_1_53.wav",
+      "duration_ms": null,
+      "dynamic": false,
+      "slots": []
+    },
+    {
+      "cue_id": "s_r1_01",
+      "kind": "script",
+      "text": "Первая папка закрыта. Мы нашли восемь ошибок: в тексте и на портретах.",
+      "text_sha256": "2d49979971b555438203aff3fd07d902d45927f907b792b19d2b3a710c75a3c6",
+      "audio": "audio/orion/s_r1_01.wav",
+      "duration_ms": null,
+      "dynamic": false,
+      "slots": []
+    },
+    {
+      "cue_id": "s_r1_02",
+      "kind": "script",
+      "text": "Самое интересное — не то, кто ошибся, а то, почему архив ошибся. Люди путают даты, лица и заслуги. Наука — это работа с ошибками.",
+      "text_sha256": "91efd9eaea0d84ef22703a29c50e70cfded2dfe4c1a4ade36ca76bc01eb35dce",
+      "audio": "audio/orion/s_r1_02.wav",
+      "duration_ms": null,
+      "dynamic": false,
+      "slots": []
+    },
+    {
+      "cue_id": "s_r1_03",
+      "kind": "script",
+      "text": "Открываем вторую папку.",
+      "text_sha256": "fd6e4a6be2c8020fcafffac3805557f0299c99b4136185da8ada9cfdab6f5b6d",
+      "audio": "audio/orion/s_r1_03.wav",
+      "duration_ms": null,
+      "dynamic": false,
+      "slots": []
+    },
+    {
+      "cue_id": "s_2_00",
+      "kind": "script",
+      "text": "Вторая папка. «Где логика?». Здесь нет биографий. Здесь — сцены из жизни организма: снимок, показатели, иногда сравнение «до и после». Ни диагноза, ни подсказки в кадре нет.",
+      "text_sha256": "bd0c290ab6447e3e390af86795526955f3eb1423909a030f4601bb0d3b35b510",
+      "audio": "audio/orion/s_2_00.wav",
+      "duration_ms": null,
+      "dynamic": false,
+      "slots": []
+    },
+    {
+      "cue_id": "s_2_01",
+      "kind": "script",
+      "text": "Что нужно сделать? Увидеть процесс. Не назвать болезнь, а объяснить, что сломалось: какой механизм, почему он запустился и как развивается. Это как смотреть на остановившиеся часы: можно заменить батарейку, а можно понять, что сломался механизм.",
+      "text_sha256": "50e41142fb9b29f77f300c01a7418d542625b0d334dbaf5fa8c942f0c7314026",
+      "audio": "audio/orion/s_2_01.wav",
+      "duration_ms": null,
+      "dynamic": false,
+      "slots": []
+    },
+    {
+      "cue_id": "s_2_02",
+      "kind": "script",
+      "text": "Двадцать секунд на просмотр — без обсуждения. Шестьдесят секунд на обсуждение. Отвечает один экипаж по жеребьёвке, остальные могут дополнять.",
+      "text_sha256": "6d2bec47c333cfc0af5148c8839bc87629da13e1707a3a5ddb0c83b83c502c64",
+      "audio": "audio/orion/s_2_02.wav",
+      "duration_ms": null,
+      "dynamic": false,
+      "slots": []
+    },
+    {
+      "cue_id": "s_2_03",
+      "kind": "script",
+      "text": "Четыре балла: процесс, определение, этиология, патогенез. Плюс один балл — за разбор конкретного показателя с карточки. Например, вы можете объяснить, что значит PaO₂ или ионизированный кальций.",
+      "text_sha256": "e17c11d804bf2efedd770d1e204e895d337c3059df32f79e373841f48eefbd2a",
+      "audio": "audio/orion/s_2_03.wav",
+      "duration_ms": null,
+      "dynamic": false,
+      "slots": []
+    },
+    {
+      "cue_id": "s_2_04",
+      "kind": "script",
+      "text": "Подсказки — две, каждая минус один балл. Первая подсказка: в какой системе искать. Вторая: с чего начинается и чем заканчивается процесс.",
+      "text_sha256": "91e5dbd9ad6d654577e96543221ec395ffb3153709bf6d0ba64cc82cd6d8319e",
+      "audio": "audio/orion/s_2_04.wav",
+      "duration_ms": null,
+      "dynamic": false,
+      "slots": []
+    },
+    {
+      "cue_id": "s_2_05",
+      "kind": "script",
+      "text": "Пять экипажей, по три карточки на экипаж. Пятнадцать карточек — пятнадцать механизмов. Порядок — по жеребьёвке.",
+      "text_sha256": "fccafd62052cdc58ff27e9f72798fd8078d868e6714354e9aeec82c6beafdf65",
+      "audio": "audio/orion/s_2_05.wav",
+      "duration_ms": null,
+      "dynamic": false,
+      "slots": []
+    },
+    {
+      "cue_id": "s_2_10",
+      "kind": "script",
+      "text": "Карточка первая. «Разговор в пустоту». Человек слышит, но не понимает обращённую речь. Аудиограмма в норме. Вопрос: почему? Двадцать секунд на просмотр.",
+      "text_sha256": "5ba1aa2b93f606f2264bec1363252d65151cbfe76e7a5dac1bab1806e4d6eeda",
+      "audio": "audio/orion/s_2_10.wav",
+      "duration_ms": null,
+      "dynamic": false,
+      "slots": []
+    },
+    {
+      "cue_id": "s_2_10d",
+      "kind": "script",
+      "text": "Обсуждение. Шестьдесят секунд. Сформулируйте процесс, определение, этиологию и патогенез.",
+      "text_sha256": "c5ae1293610275c16d92eda823159982674b29d407b929992bc86d7d1c8218d0",
+      "audio": "audio/orion/s_2_10d.wav",
+      "duration_ms": null,
+      "dynamic": false,
+      "slots": []
+    },
+    {
+      "cue_id": "s_2_10a",
+      "kind": "script",
+      "text": "Сенсорная афазия Вернике. Ведущее звено — разрушение фонематического анализа: человек слышит звуки, но они не складываются в слова. Поэтому он не понимает речь, хотя слух сохранён.",
+      "text_sha256": "6db9d6cf6528bb5401b1c036f80d972266ead7f1dbfdc193a3a6307134a212dd",
+      "audio": "audio/orion/s_2_10a.wav",
+      "duration_ms": null,
+      "dynamic": false,
+      "slots": []
+    },
+    {
+      "cue_id": "s_2_11",
+      "kind": "script",
+      "text": "Карточка вторая. «Половина поля». На периметрии у каждого глаза выпадает правая половина. Вопрос: где поражён зрительный путь? Двадцать секунд.",
+      "text_sha256": "b67ac0711bf5a30d318b2e01a063692cf066462addb1b9e5a0bdff9d80f43b7a",
+      "audio": "audio/orion/s_2_11.wav",
+      "duration_ms": null,
+      "dynamic": false,
+      "slots": []
+    },
+    {
+      "cue_id": "s_2_11d",
+      "kind": "script",
+      "text": "Обсуждение. Шестьдесят секунд. Работайте как команда: один называет, другие проверяют.",
+      "text_sha256": "d3c8ae42fd86f788bc25a13eed9c973255399518d711c074adcae7c463b6bc69",
+      "audio": "audio/orion/s_2_11d.wav",
+      "duration_ms": null,
+      "dynamic": false,
+      "slots": []
+    },
+    {
+      "cue_id": "s_2_11a",
+      "kind": "script",
+      "text": "Правосторонняя гомонимная гемианопсия. Поражён левый зрительный путь позади хиазмы. Волокна от одноимённых половин сетчатки идут вместе, поэтому выключаются противоположные половины полей.",
+      "text_sha256": "5a3522f76ff3ca66c751f9d8a1a501de2f24afc6941188df48071a7009b0a0de",
+      "audio": "audio/orion/s_2_11a.wav",
+      "duration_ms": null,
+      "dynamic": false,
+      "slots": []
+    },
+    {
+      "cue_id": "s_2_12",
+      "kind": "script",
+      "text": "Карточка третья. «Бреется наполовину». Человек не замечает левую половину лица и пространства. Это не слепота и не паралич. Вопрос: что это? Двадцать секунд.",
+      "text_sha256": "5dcac02591cab4635a22b301ff994a57fee83a46ab5ad90f56883d3d738f9e31",
+      "audio": "audio/orion/s_2_12.wav",
+      "duration_ms": null,
+      "dynamic": false,
+      "slots": []
+    },
+    {
+      "cue_id": "s_2_12d",
+      "kind": "script",
+      "text": "Обсуждение. Шестьдесят секунд. Не спешите: сначала процесс, потом механизм.",
+      "text_sha256": "d36c7a7a9bd4dda3ad2aa4536e5b547db04eb34e34bd42830f2463ac4b4e35e3",
+      "audio": "audio/orion/s_2_12d.wav",
+      "duration_ms": null,
+      "dynamic": false,
+      "slots": []
+    },
+    {
+      "cue_id": "s_2_12a",
+      "kind": "script",
+      "text": "Левосторонний пространственный неглект. Поражены правополушарные сети внимания, чаще теменно-височные. Правое полушарие отвечает за внимание к обоим полям, поэтому его поражение даёт левосторонний неглект.",
+      "text_sha256": "779833ab2839ecbbe16106ea239a958b3111fcba67550a71abc17af87260bc9b",
+      "audio": "audio/orion/s_2_12a.wav",
+      "duration_ms": null,
+      "dynamic": false,
+      "slots": []
+    },
+    {
+      "cue_id": "s_2_13",
+      "kind": "script",
+      "text": "Карточка четвёртая. «На высоте пять тысяч». Доля кислорода в воздухе та же — двадцать один процент. А насыщение падает. Вопрос: почему? Двадцать секунд.",
+      "text_sha256": "99519baec887ed9f108b490359ddab0f5414a47b3dba953cf4c70d5c5df00d28",
+      "audio": "audio/orion/s_2_13.wav",
+      "duration_ms": null,
+      "dynamic": false,
+      "slots": []
+    },
+    {
+      "cue_id": "s_2_13d",
+      "kind": "script",
+      "text": "",
+      "text_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "audio": "audio/orion/s_2_13d.wav",
+      "duration_ms": null,
+      "dynamic": false,
+      "slots": []
+    },
+    {
+      "cue_id": "s_2_14",
+      "kind": "script",
+      "text": "Карточка пятая. «Отказ поглотителя». В замкнутом объёме сломалась система очистки воздуха. Вопрос: что накопилось в крови и как это меняет кислотно-основное состояние? Двадцать секунд.",
+      "text_sha256": "a4737eb22dbb8b54644361e6c356ff555010d67a362024b38d6a569b4da749a5",
+      "audio": "audio/orion/s_2_14.wav",
+      "duration_ms": null,
+      "dynamic": false,
+      "slots": []
+    },
+    {
+      "cue_id": "s_2_14d",
+      "kind": "script",
+      "text": "",
+      "text_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "audio": "audio/orion/s_2_14d.wav",
+      "duration_ms": null,
+      "dynamic": false,
+      "slots": []
+    },
+    {
+      "cue_id": "s_2_15",
+      "kind": "script",
+      "text": "Карточка шестая. «Ноль часов, двадцать четыре часа». На орбите за сутки отекает лицо. Вопрос: это болезнь или адаптация? Двадцать секунд.",
+      "text_sha256": "a780894938114fb120f7719d405eb5748679d2fb6416f8ebd7eef8f057f7b012",
+      "audio": "audio/orion/s_2_15.wav",
+      "duration_ms": null,
+      "dynamic": false,
+      "slots": []
+    },
+    {
+      "cue_id": "s_2_15d",
+      "kind": "script",
+      "text": "",
+      "text_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "audio": "audio/orion/s_2_15d.wav",
+      "duration_ms": null,
+      "dynamic": false,
+      "slots": []
+    },
+    {
+      "cue_id": "s_2_16",
+      "kind": "script",
+      "text": "Карточка седьмая. «Три цвета одной кисти». После холода пальцы белеют, синеют и краснеют. Вопрос: что это за приступ и чем он отличается от обморожения? Двадцать секунд.",
+      "text_sha256": "ffbdd7b2e8b0571ae9e44fc449c850a9b885de51418e98f3bd65f119ce3bc3b9",
+      "audio": "audio/orion/s_2_16.wav",
+      "duration_ms": null,
+      "dynamic": false,
+      "slots": []
+    },
+    {
+      "cue_id": "s_2_16d",
+      "kind": "script",
+      "text": "",
+      "text_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "audio": "audio/orion/s_2_16d.wav",
+      "duration_ms": null,
+      "dynamic": false,
+      "slots": []
+    },
+    {
+      "cue_id": "s_2_17",
+      "kind": "script",
+      "text": "Карточка восьмая. «Веки устают». Птоз усиливается к вечеру и проходит утром. Вопрос: почему симптом зависит от нагрузки? Двадцать секунд.",
+      "text_sha256": "be067628b00593d2a13575e8662f1782a4866d614207ef8ce22f954af0656ab0",
+      "audio": "audio/orion/s_2_17.wav",
+      "duration_ms": null,
+      "dynamic": false,
+      "slots": []
+    },
+    {
+      "cue_id": "s_2_17d",
+      "kind": "script",
+      "text": "",
+      "text_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "audio": "audio/orion/s_2_17d.wav",
+      "duration_ms": null,
+      "dynamic": false,
+      "slots": []
+    },
+    {
+      "cue_id": "s_2_18",
+      "kind": "script",
+      "text": "Карточка девятая. «Ямка от пальца». После надавливания на голень остаётся ямка. Вопрос: какой механизм отёка здесь показан? Двадцать секунд.",
+      "text_sha256": "2fb1d58d376050496cdd7ca3aacf04fb22eb37537dd70201b1c86b429a841f85",
+      "audio": "audio/orion/s_2_18.wav",
+      "duration_ms": null,
+      "dynamic": false,
+      "slots": []
+    },
+    {
+      "cue_id": "s_2_18d",
+      "kind": "script",
+      "text": "",
+      "text_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "audio": "audio/orion/s_2_18d.wav",
+      "duration_ms": null,
+      "dynamic": false,
+      "slots": []
+    },
+    {
+      "cue_id": "s_2_19",
+      "kind": "script",
+      "text": "Карточка десятая. «Рука-копьё». Манжета на плече вызывает спазм кисти. Вопрос: почему низкий кальций даёт спазм и как называется этот приём? Двадцать секунд.",
+      "text_sha256": "102e2326ab10c541256738abb76aca35592c4146b4dd172608d4619e5f621178",
+      "audio": "audio/orion/s_2_19.wav",
+      "duration_ms": null,
+      "dynamic": false,
+      "slots": []
+    },
+    {
+      "cue_id": "s_2_19d",
+      "kind": "script",
+      "text": "",
+      "text_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "audio": "audio/orion/s_2_19d.wav",
+      "duration_ms": null,
+      "dynamic": false,
+      "slots": []
+    },
+    {
+      "cue_id": "s_2_20",
+      "kind": "script",
+      "text": "Карточка одиннадцатая. «Жёлтый глаз, тёмная моча». Склеры жёлтые, моча тёмная, кал светлый. Вопрос: какой тип желтухи и почему? Двадцать секунд.",
+      "text_sha256": "4a92f74732c765b13a6e9ca040b35cc714b2a1d65e1e4d963f261fb07426e309",
+      "audio": "audio/orion/s_2_20.wav",
+      "duration_ms": null,
+      "dynamic": false,
+      "slots": []
+    },
+    {
+      "cue_id": "s_2_20d",
+      "kind": "script",
+      "text": "Обсуждение. Шестьдесят секунд. Смотрите на прямой бил> «Обсуждение. Шестьдесят секунд. Сформулируйте ответ так, чтобы его понял зал.",
+      "text_sha256": "e8767d2ac093564dc94b707c49b7684a67c9f2f9365660088a262fd92e50a656",
+      "audio": "audio/orion/s_2_20d.wav",
+      "duration_ms": null,
+      "dynamic": false,
+      "slots": []
+    },
+    {
+      "cue_id": "s_2_21",
+      "kind": "script",
+      "text": "Карточка двенадцатая. «Багровые полосы». Широкие стрии, мышечная слабость, проба с дексаметазоном без подавления. Вопрос: почему появляются стрии и что показывает проба? Двадцать секунд.",
+      "text_sha256": "e7a569c655f3daf7c17ea0ce4ee3b52903b5df2c4452e2af56a05146957199ae",
+      "audio": "audio/orion/s_2_21.wav",
+      "duration_ms": null,
+      "dynamic": false,
+      "slots": []
+    },
+    {
+      "cue_id": "s_2_21d",
+      "kind": "script",
+      "text": "",
+      "text_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "audio": "audio/orion/s_2_21d.wav",
+      "duration_ms": null,
+      "dynamic": false,
+      "slots": []
+    },
+    {
+      "cue_id": "s_2_22",
+      "kind": "script",
+      "text": "Карточка тринадцатая. «Шоколадная кровь». Кровь тёмная, PaO₂ высокое, а сатурация низкая. Вопрос: где ошибка? Двадцать секунд.",
+      "text_sha256": "c3313be5e575253dd117b1bc2d8ca10a67a69c74a7c86292a276f8021c6ff97a",
+      "audio": "audio/orion/s_2_22.wav",
+      "duration_ms": null,
+      "dynamic": false,
+      "slots": []
+    },
+    {
+      "cue_id": "s_2_22d",
+      "kind": "script",
+      "text": "",
+      "text_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "audio": "audio/orion/s_2_22d.wav",
+      "duration_ms": null,
+      "dynamic": false,
+      "slots": []
+    },
+    {
+      "cue_id": "s_2_23",
+      "kind": "script",
+      "text": "Карточка четырнадцатая. «Обувь на два размера больше». За пять лет размер обуви вырос с сорок второго до сорок шестого, кольцо стало мало. Вопрос: какой гормон избыточен и почему растут именно кисти, стопы и лицо? Двадцать секунд.",
+      "text_sha256": "939a56f9187bd5de3738b891111d76f03617ae71148a89aa71da8fdafe23ac69",
+      "audio": "audio/orion/s_2_23.wav",
+      "duration_ms": null,
+      "dynamic": false,
+      "slots": []
+    },
+    {
+      "cue_id": "s_2_23d",
+      "kind": "script",
+      "text": "",
+      "text_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "audio": "audio/orion/s_2_23d.wav",
+      "duration_ms": null,
+      "dynamic": false,
+      "slots": []
+    },
+    {
+      "cue_id": "s_2_24",
+      "kind": "script",
+      "text": "Карточка пятнадцатая. «Оса». Укус, отёк шеи, свистящее дыхание, давление семьдесят пять на сорок пять. Вопрос: почему падает давление и что нельзя упустить в ответе? Двадцать секунд.",
+      "text_sha256": "1b477f2d89bc24d56f81d195f809e6e3346619d5e8880b28cc457eb93a02d95e",
+      "audio": "audio/orion/s_2_24.wav",
+      "duration_ms": null,
+      "dynamic": false,
+      "slots": []
+    },
+    {
+      "cue_id": "s_2_24d",
+      "kind": "script",
+      "text": "",
+      "text_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "audio": "audio/orion/s_2_24d.wav",
+      "duration_ms": null,
+      "dynamic": false,
+      "slots": []
+    },
+    {
+      "cue_id": "s_2_30",
+      "kind": "script",
+      "text": "Кто отвечает? Экипаж [N]. У вас есть одна попытка, но остальные могут дополнять.",
+      "text_sha256": "c7bb73601f771c15813222e1d991c42dbc054264cf9f734090ccd8320abb4f3b",
+      "audio": "audio/orion/s_2_30.wav",
+      "duration_ms": null,
+      "dynamic": true,
+      "slots": [
+        "N"
+      ]
+    },
+    {
+      "cue_id": "s_2_31",
+      "kind": "script",
+      "text": "Кто объяснит показатель с карточки? Это плюс один балл. Например, что означает вот эта цифра и почему она важна.",
+      "text_sha256": "2680c8093c133160b275272b010400e160cc03be38c72bc995b9e78124396570",
+      "audio": "audio/orion/s_2_31.wav",
+      "duration_ms": null,
+      "dynamic": false,
+      "slots": []
+    },
+    {
+      "cue_id": "s_2_32",
+      "kind": "script",
+      "text": "Четыре балла. Процесс, определение, этиология, патогенез. Жюри фиксирует.",
+      "text_sha256": "0449a803a1bbfa3498c46de4b4cec848aa7e5d324c423fd88c4c60cd9d18392f",
+      "audio": "audio/orion/s_2_32.wav",
+      "duration_ms": null,
+      "dynamic": false,
+      "slots": []
+    },
+    {
+      "cue_id": "s_2_33",
+      "kind": "script",
+      "text": "Три балла. Один из критериев вы не закрыли, но основное назвали.",
+      "text_sha256": "2dffee14fd4fe52d1c35fb0b7657c64b569d9f34a63bcdd13e8c4dede295b90b",
+      "audio": "audio/orion/s_2_33.wav",
+      "duration_ms": null,
+      "dynamic": false,
+      "slots": []
+    },
+    {
+      "cue_id": "s_2_34",
+      "kind": "script",
+      "text": "Два балла. Есть процесс и часть механизма, но не хватает системы.",
+      "text_sha256": "cb522ece0581d60687b73d8b0b832bf0cb62836cff70c5bb41fad1020553da87",
+      "audio": "audio/orion/s_2_34.wav",
+      "duration_ms": null,
+      "dynamic": false,
+      "slots": []
+    },
+    {
+      "cue_id": "s_2_35",
+      "kind": "script",
+      "text": "Один балл. Направление верное, но этого мало.",
+      "text_sha256": "17b5fa90583ffa3d091dc4230ec3f4a180140da5f4f04b1edf3e16d9a781b579",
+      "audio": "audio/orion/s_2_35.wav",
+      "duration_ms": null,
+      "dynamic": false,
+      "slots": []
+    },
+    {
+      "cue_id": "s_2_40",
+      "kind": "script",
+      "text": "Этап второй завершён. Пятнадцать карточек, пятнадцать механизмов. Жюри подводит итог.",
+      "text_sha256": "943721260f9ff38e207912cd7b644cc35487b432d121f098e8e7a6f699b552b6",
+      "audio": "audio/orion/s_2_40.wav",
+      "duration_ms": null,
+      "dynamic": false,
+      "slots": []
+    },
+    {
+      "cue_id": "s_2_41",
+      "kind": "script",
+      "text": "Экспедицию покидает экипаж [N].",
+      "text_sha256": "37e699a5710e6f96c29844337f84a4d2bb60f9fc75f32a5f747ee40652c90d13",
+      "audio": "audio/orion/s_2_41.wav",
+      "duration_ms": null,
+      "dynamic": true,
+      "slots": [
+        "N"
+      ]
+    },
+    {
+      "cue_id": "s_2_42",
+      "kind": "script",
+      "text": "Вы остаётесь в зале. Ваши баллы в архиве, ваши ответы — в истории. Аплодисменты.",
+      "text_sha256": "0f884466228b8bcca3571b52e4de467a51281beabc520ed25de12f4a3512d3bd",
+      "audio": "audio/orion/s_2_42.wav",
+      "duration_ms": null,
+      "dynamic": false,
+      "slots": []
+    },
+    {
+      "cue_id": "s_2_43",
+      "kind": "script",
+      "text": "Четыре экипажа продолжают путь. Впереди — третья папка.",
+      "text_sha256": "ff29ce7d68fde3dfcad0dbfc82cf454bfd7309183b7d636439f8bf847b2428a9",
+      "audio": "audio/orion/s_2_43.wav",
+      "duration_ms": null,
+      "dynamic": false,
+      "slots": []
+    },
+    {
+      "cue_id": "s_r2_01",
+      "kind": "script",
+      "text": "Вторая папка закрыта. Мы увидели, как организм теряет речь, зрение, равновесие, тепло и способность свертываться.",
+      "text_sha256": "bbab485926f827697da2070e4fcc1a6f4f54928b20219c9c26d76efc475fb1ab",
+      "audio": "audio/orion/s_r2_01.wav",
+      "duration_ms": null,
+      "dynamic": false,
+      "slots": []
+    },
+    {
+      "cue_id": "s_r2_02",
+      "kind": "script",
+      "text": "Самое важное — не запомнить название. Важно увидеть механизм: что сломалось, почему и что будет дальше.",
+      "text_sha256": "7bc3dcc3b98cbdced27ddfbc2ea4846c51d2c6386e9d8c33cde645fc2784d571",
+      "audio": "audio/orion/s_r2_02.wav",
+      "duration_ms": null,
+      "dynamic": false,
+      "slots": []
+    },
+    {
+      "cue_id": "s_r2_03",
+      "kind": "script",
+      "text": "Открываем третью папку.",
+      "text_sha256": "c28ad92d0eaae6f9503ab20213a9e7da4883742ccda9c585e56c4bea2ec949e0",
+      "audio": "audio/orion/s_r2_03.wav",
+      "duration_ms": null,
+      "dynamic": false,
+      "slots": []
+    },
+    {
+      "cue_id": "s_3_00",
+      "kind": "script",
+      "text": "Третья папка. «Пятый лишний». Здесь пять формулировок. Четыре — родственники: их объединяет механизм. Пятая — чужая. Иногда она не просто чужая, а врёт: искажает механизм.",
+      "text_sha256": "3f10e535d0ec9082aa98a494faafe14260a26187abf1406d71498240bfeb575f",
+      "audio": "audio/orion/s_3_00.wav",
+      "duration_ms": null,
+      "dynamic": false,
+      "slots": []
+    },
+    {
+      "cue_id": "s_3_01",
+      "kind": "script",
+      "text": "Это не игра «найди непохожее слово». Это игра «пойми принцип». Представьте: четыре варианта — медиаторы воспаления, а пятый — кортизол. Кортизол тоже участвует в воспалении, но с другой стороны: он его подавляет. Он лишний, потому что не является медиатором. Вот и вся логика.",
+      "text_sha256": "b40b2ec73374b9abb14cfdac34438a8161b148f8c155315bf245d53d985b56c8",
+      "audio": "audio/orion/s_3_01.wav",
+      "duration_ms": null,
+      "dynamic": false,
+      "slots": []
+    },
+    {
+      "cue_id": "s_3_02",
+      "kind": "script",
+      "text": "Тридцать секунд на задание. Все четыре экипажа поднимают карточку с буквой одновременно. Карточка не меняется. Верный ответ — два балла, объяснение по просьбе ведущего — плюс один.",
+      "text_sha256": "ba93f80173a12b666f1fc168a6bdb1044bc931f39f406c90b18b77717f2a4222",
+      "audio": "audio/orion/s_3_02.wav",
+      "duration_ms": null,
+      "dynamic": false,
+      "slots": []
+    },
+    {
+      "cue_id": "s_3_03",
+      "kind": "script",
+      "text": "В заданиях с двенадцатого по семнадцатое лишний — неверное утверждение: четыре факта верны, один искажает механизм. Слушайте внимательно.",
+      "text_sha256": "e071afad6eda46efa9034d3c3a63eb90eb05e967320b4f956ca4603021cca095",
+      "audio": "audio/orion/s_3_03.wav",
+      "duration_ms": null,
+      "dynamic": false,
+      "slots": []
+    },
+    {
+      "cue_id": "s_3_04",
+      "kind": "script",
+      "text": "Ведущий читает задание и варианты один раз. Слушайте до конца, не перебивайте.",
+      "text_sha256": "88fe3b185a3da1819f45cb9ff52dee5f1b38b467a4a5e6fe2827a4cf40f72825",
+      "audio": "audio/orion/s_3_04.wav",
+      "duration_ms": null,
+      "dynamic": false,
+      "slots": []
+    },
+    {
+      "cue_id": "s_3_01r",
+      "kind": "script",
+      "text": "Задание первое. Медиаторы острого воспаления. Слушайте пять вариантов. Четыре — одна семья по механизму, пятый — чужой. A. Гистамин; B. Брадикинин; C. Кортизол; D. Простагландин E2; E. Лейкотриен B4. Тридцать секунд.",
+      "text_sha256": "13ff33d9b4118372f4842aa4a15fd9ca21dcd33078b61cb15a2805fc4ff99d74",
+      "audio": "audio/orion/s_3_01r.wav",
+      "duration_ms": null,
+      "dynamic": false,
+      "slots": []
+    },
+    {
+      "cue_id": "s_3_02r",
+      "kind": "script",
+      "text": "Задание второе. Типы гипоксии: механизм, а не причина. Слушайте пять вариантов. Четыре — одна семья по механизму, пятый — чужой. A. Снижение парциального давления кислорода во вдыхаемом воздухе; B. Альвеолярная гиповентиляция; C. Внутрилёгочное шунтирование крови справа налево; D. Отравление цианидами; E. Утолщение альвеолярно-капиллярной мембраны. Тридцать секунд.",
+      "text_sha256": "8e491631fec81231c0955e9f1fb1443eb1bf4ca067dc5812d292c66d246eb205",
+      "audio": "audio/orion/s_3_02r.wav",
+      "duration_ms": null,
+      "dynamic": false,
+      "slots": []
+    },
+    {
+      "cue_id": "s_3_03r",
+      "kind": "script",
+      "text": "Задание третье. Стадии лихорадки. Слушайте пять вариантов. Четыре — одна семья по механизму, пятый — чужой. A. Озноб; B. Профузное потоотделение и расширение кожных сосудов; C. Ощущение холода; D. Увеличение сократительного термогенеза; E. Бледность кожных покровов. Тридцать секунд.",
+      "text_sha256": "93f365aa0b052a582420ddc980a9bce1f5de7c35d884ea0250b05c6d1bbdbdae",
+      "audio": "audio/orion/s_3_03r.wav",
+      "duration_ms": null,
+      "dynamic": false,
+      "slots": []
+    },
+    {
+      "cue_id": "s_3_04r",
+      "kind": "script",
+      "text": "Задание четвёртое. Механизмы формирования отёка. Слушайте пять вариантов. Четыре — одна семья по механизму, пятый — чужой. A. Повышение гидростатического давления в капиллярах; B. Снижение онкотического давления плазмы; C. Повышение проницаемости капиллярной стенки; D. Нарушение лимфооттока; E. Повышение осмотического давления плазмы. Тридцать секунд.",
+      "text_sha256": "060ffa778d063ecf4ef5828111059ef1118923c773ddbb35607a0346adbdd40e",
+      "audio": "audio/orion/s_3_04r.wav",
+      "duration_ms": null,
+      "dynamic": false,
+      "slots": []
+    },
+    {
+      "cue_id": "s_3_05r",
+      "kind": "script",
+      "text": "Задание пятое. Механизмы гиперчувствительности. Слушайте пять вариантов. Четыре — одна семья по механизму, пятый — чужой. A. Цитотоксичность IgG с участием комплемента против антигенов базальной мембраны; B. Фиксация IgE на FcεRI тучных клеток; C. Дегрануляция тучных клеток с выходом гистамина и триптазы; D. Переключение B-клеток на синтез IgE под действием IL-4 и IL-13; E. Спазм гладкой мускулатуры бронхов и расширение сосудов под действием медиаторов. Тридцать секунд.",
+      "text_sha256": "efec45ba6dacece5a5cb081f629948fd0546fa6bc89f2f3d3d8a9047fffa7b3a",
+      "audio": "audio/orion/s_3_05r.wav",
+      "duration_ms": null,
+      "dynamic": false,
+      "slots": []
+    },
+    {
+      "cue_id": "s_3_06r",
+      "kind": "script",
+      "text": "Задание шестое. Эффекты системы комплемента. Слушайте пять вариантов. Четыре — одна семья по механизму, пятый — чужой. A. Опсонизация микроорганизмов фрагментом C3b; B. Формирование мембраноатакующего комплекса C5b–C9; C. Хемотаксис нейтрофилов под действием C5a; D. Анафилатоксическое действие C3a и C5a; E. Расщепление фибрина с образованием D-димера. Тридцать секунд.",
+      "text_sha256": "148f96d3e94cf59819f26f48dccfb6330db0eec329db691ca05d1516508687a0",
+      "audio": "audio/orion/s_3_06r.wav",
+      "duration_ms": null,
+      "dynamic": false,
+      "slots": []
+    },
+    {
+      "cue_id": "s_3_07r",
+      "kind": "script",
+      "text": "Задание седьмое. Витамин-K-зависимые факторы свёртывания. Слушайте пять вариантов. Четыре — одна семья по механизму, пятый — чужой. A. Протромбин (II); B. Антигемофильный глобулин A (VIII); C. Проконвертин (VII); D. Кристмас-фактор (IX); E. Фактор Стюарта–Прауэра (X). Тридцать секунд.",
+      "text_sha256": "746b683896a049488cb694b712bdfb87057402d40edc772b2e5dac111be767c3",
+      "audio": "audio/orion/s_3_07r.wav",
+      "duration_ms": null,
+      "dynamic": false,
+      "slots": []
+    },
+    {
+      "cue_id": "s_3_08r",
+      "kind": "script",
+      "text": "Задание восьмое. Показатели кислотно-основного состояния. Слушайте пять вариантов. Четыре — одна семья по механизму, пятый — чужой. A. Сдвиг показателя BE (избытка оснований) в отрицательную область; B. Снижение pCO2 за счёт гипервентиляции; C. Повышение концентрации бикарбоната плазмы; D. pH в пределах нормального диапазона; E. Увеличение анионной разницы. Тридцать секунд.",
+      "text_sha256": "fdf21c39acf451a9e63293c3be62ee0b35d9606612fcded4c450228d6d0ec4f9",
+      "audio": "audio/orion/s_3_08r.wav",
+      "duration_ms": null,
+      "dynamic": false,
+      "slots": []
+    },
+    {
+      "cue_id": "s_3_09r",
+      "kind": "script",
+      "text": "Задание девятое. Гемодинамические показатели при шоке. Слушайте пять вариантов. Четыре — одна семья по механизму, пятый — чужой. A. Низкое центральное венозное давление; B. Компенсаторная тахикардия; C. Снижение давления заклинивания лёгочных капилляров; D. Набухание шейных вен; E. Повышение общего периферического сопротивления. Тридцать секунд.",
+      "text_sha256": "9f738f205a9665bdeb3e397488d832ab2e358528a62f2a7eba62d29f1bd98ad4",
+      "audio": "audio/orion/s_3_09r.wav",
+      "duration_ms": null,
+      "dynamic": false,
+      "slots": []
+    },
+    {
+      "cue_id": "s_3_10r",
+      "kind": "script",
+      "text": "Задание десятое. Фазы раневого процесса. Слушайте пять вариантов. Четыре — одна семья по механизму, пятый — чужой. A. Образование грануляционной ткани и синтез коллагена; B. Повышение проницаемости сосудов и экссудация; C. Миграция нейтрофилов в рану; D. Очищение раны макрофагами; E. Ацидоз и активация протеолиза в очаге. Тридцать секунд.",
+      "text_sha256": "8db7e52fa5a3f12610a7187b45a630479a1e211ffee3dbe3ee22750b62e00656",
+      "audio": "audio/orion/s_3_10r.wav",
+      "duration_ms": null,
+      "dynamic": false,
+      "slots": []
+    },
+    {
+      "cue_id": "s_3_11r",
+      "kind": "script",
+      "text": "Задание одиннадцатое. Опухолевые маркеры. Слушайте пять вариантов. Четыре — одна семья по механизму, пятый — чужой. A. Альфа-фетопротеин (АФП); B. Простат-специфический антиген (ПСА); C. CA-125; D. Кальцитонин; E. С-реактивный белок. Тридцать секунд.",
+      "text_sha256": "6ca18d337b137690264c7f3cfa87f94e7babc85470bab268d9af58ec712d1bca",
+      "audio": "audio/orion/s_3_11r.wav",
+      "duration_ms": null,
+      "dynamic": false,
+      "slots": []
+    },
+    {
+      "cue_id": "s_3_12r",
+      "kind": "script",
+      "text": "Задание двенадцатое. Гипобарическая гипоксия (космос). Слушайте пять вариантов. Четыре факта верны, один искажает механизм. A. При подъёме на высоту снижается парциальное давление O2 во вдыхаемом воздухе, тогда как его фракция остаётся неизменной; B. Гипервентиляция при острой гипобарической гипоксии ведёт к гипокапнии и может угнетать дыхательный центр; C. Ведущим механизмом артериальной гипоксемии является увеличение альвеолярно-артериального градиента по O2; D. При длительной адаптации развиваются эритроцитоз и увеличение содержания 2,3-ДФГ в эритроцитах; E. Алкалоз, возникающий при гипервентиляции, смещает кривую диссоциации гемоглобина влево и затрудняет отдачу O2 тканям. Тридцать секунд.",
+      "text_sha256": "1dee1cd83e3d8e8e548da65af297b5bdaafe8dbe22d5d0fef63f358135b9753d",
+      "audio": "audio/orion/s_3_12r.wav",
+      "duration_ms": null,
+      "dynamic": false,
+      "slots": []
+    },
+    {
+      "cue_id": "s_3_13r",
+      "kind": "script",
+      "text": "Задание тринадцатое. Невесомость и перераспределение жидкости (космос). Слушайте пять вариантов. Четыре факта верны, один искажает механизм. A. В первые часы невесомости жидкость смещается из нижних конечностей к голове, повышается венозное давление в верхней половине тела; B. Растяжение волюморецепторов предсердий увеличивает секрецию предсердного натрийуретического пептида; C. Следствием является усиление натрийуреза и диуреза с уменьшением объёма плазмы; D. Снижение объёма плазмы на 10–15 % в полёте способствует ортостатической неустойчивости после возвращения; E. Ведущим звеном адаптации к невесомости является компенсаторное усиление секреции альдостерона, задерживающего натрий и воду. Тридцать секунд.",
+      "text_sha256": "710630a9447618168182ad8277e2c53f7e000372c10e0db0bbacac75cd5ef2d3",
+      "audio": "audio/orion/s_3_13r.wav",
+      "duration_ms": null,
+      "dynamic": false,
+      "slots": []
+    },
+    {
+      "cue_id": "s_3_14r",
+      "kind": "script",
+      "text": "Задание четырнадцатое. Радиационное поражение (космос). Слушайте пять вариантов. Четыре факта верны, один искажает механизм. A. Радиочувствительность выше у клеток с высокой митотической активностью и низкой степенью дифференцировки; B. Основной механизм гибели клетки — прямой разрыв пептидных связей белков; радиолиз воды существенного значения не имеет; C. При общем облучении в первую очередь страдают костный мозг, лимфоидная ткань и эпителий кишечника; D. Костномозговой синдром развивается при общем облучении в диапазоне примерно 1–10 Гр; E. Критической мишенью радиационного повреждения считают ДНК, а не мембранные липиды. Тридцать секунд.",
+      "text_sha256": "c61e883d8a68a996488bbda4d662f5256f1ab1c0afbea30ef2869221f4470501",
+      "audio": "audio/orion/s_3_14r.wav",
+      "duration_ms": null,
+      "dynamic": false,
+      "slots": []
+    },
+    {
+      "cue_id": "s_3_15r",
+      "kind": "script",
+      "text": "Задание пятнадцатое. Гиперкапния в замкнутом объёме (космос). Слушайте пять вариантов. Четыре факта верны, один искажает механизм. A. Стимуляция дыхательного центра через рост концентрации H+ в спинномозговой жидкости; B. Расширение мозговых сосудов и повышение внутричерепного давления; C. Сдвиг кривой диссоциации гемоглобина вправо (эффект Бора); D. Быстрая, в течение минут, почечная компенсация с задержкой бикарбоната; E. Наркотическое действие и угнетение дыхательного центра при высоких концентрациях. Тридцать секунд.",
+      "text_sha256": "d1ac04767b80c414c4fe0adba01592f40389789f6b91c6ed7b2c2e3566df0d04",
+      "audio": "audio/orion/s_3_15r.wav",
+      "duration_ms": null,
+      "dynamic": false,
+      "slots": []
+    },
+    {
+      "cue_id": "s_3_16r",
+      "kind": "script",
+      "text": "Задание шестнадцатое. Детренированность и ортостатическая устойчивость (космос). Слушайте пять вариантов. Четыре факта верны, один искажает механизм. A. Повышение чувствительности артериального барорефлекса; B. Снижение максимального потребления кислорода (МПК); C. Атрофия постуральных мышц и ослабление мышечного насоса; D. Остеопения с преобладанием резорбции кости; E. Снижение объёма плазмы и ортостатическая неустойчивость. Тридцать секунд.",
+      "text_sha256": "3d9f635a183332b88fe55de1ce89b2c870c97bfcd1fe01415a7e78ce64314774",
+      "audio": "audio/orion/s_3_16r.wav",
+      "duration_ms": null,
+      "dynamic": false,
+      "slots": []
+    },
+    {
+      "cue_id": "s_3_17r",
+      "kind": "script",
+      "text": "Задание семнадцатое. Патогенез ДВС-синдрома. Слушайте пять вариантов. Четыре факта верны, один искажает механизм. A. ДВС — приобретённая коагулопатия с генерализованной активацией свёртывания и последующим потреблением факторов и тромбоцитов; B. Характерны тромбоцитопения потребления и снижение уровня фибриногена; C. Повышение D-димера отражает активацию фибринолиза при ДВС; D. Микротромбозы в микроциркуляторном русле лежат в основе полиорганной недостаточности; E. Пусковым звеном ДВС является первичная активация фибринолиза, а свёртывание активируется вторично. Тридцать секунд.",
+      "text_sha256": "396a03c8c7bbea9673d67b2bf24d47e9835970240a6d3f0d9d8a3023acc7adf8",
+      "audio": "audio/orion/s_3_17r.wav",
+      "duration_ms": null,
+      "dynamic": false,
+      "slots": []
+    },
+    {
+      "cue_id": "s_3_18r",
+      "kind": "script",
+      "text": "Задание восемнадцатое. Гипокалиемия. Слушайте пять вариантов. Четыре — одна семья по механизму, пятый — чужой. A. Мышечная слабость; B. Метаболический алкалоз; C. Повышение нервно-мышечной возбудимости вплоть до тетании; D. Уплощение зубца T и появление зубца U на ЭКГ; E. Парез кишечника вплоть до динамической непроходимости. Тридцать секунд.",
+      "text_sha256": "1b5833e38c41211e9d1b95045f4c272c059c338acc7c23b38ab7efae39553ca6",
+      "audio": "audio/orion/s_3_18r.wav",
+      "duration_ms": null,
+      "dynamic": false,
+      "slots": []
+    },
+    {
+      "cue_id": "s_3_19r",
+      "kind": "script",
+      "text": "Задание девятнадцатое. Стресс-реакция (общий адаптационный синдром). Слушайте пять вариантов. Четыре — одна семья по механизму, пятый — чужой. A. Активация симпатоадреналовой системы; B. Гиперплазия тимуса и лимфоцитоз; C. Повышение секреции АКТГ и глюкокортикоидов; D. Эрозивно-язвенные поражения слизистой желудка; E. Гипергликемия вследствие глюконеогенеза. Тридцать секунд.",
+      "text_sha256": "a57c9717db8153f8c7e07d626463019d12bbead36dfbe838e666ac4ba3024312",
+      "audio": "audio/orion/s_3_19r.wav",
+      "duration_ms": null,
+      "dynamic": false,
+      "slots": []
+    },
+    {
+      "cue_id": "s_3_20r",
+      "kind": "script",
+      "text": "Задание двадцатое. Гипертрофия и гиперплазия. Слушайте пять вариантов. Четыре — одна семья по механизму, пятый — чужой. A. Увеличение числа гепатоцитов после резекции печени; B. Увеличение числа клеток костного мозга при гемолизе; C. Увеличение числа тироцитов при дефиците йода; D. Увеличение массы миокарда при артериальной гипертензии; E. Разрастание эпителия и стромы простаты при её доброкачественном увеличении. Тридцать секунд.",
+      "text_sha256": "6b2006572b7f357a8ee780bb34f814b81fccb464bb1295560d5954255cc82030",
+      "audio": "audio/orion/s_3_20r.wav",
+      "duration_ms": null,
+      "dynamic": false,
+      "slots": []
+    },
+    {
+      "cue_id": "s_3_01a",
+      "kind": "script",
+      "text": "Правильный ответ — C. Кортизол. Почему? Кортизол — глюкокортикоид, он подавляет воспаление, а не запускает его.",
+      "text_sha256": "b82653a0ea6ca66b84fbfa201bc23d29bcd5c20bd0cb7a6e1af4fdec422d519f",
+      "audio": "audio/orion/s_3_01a.wav",
+      "duration_ms": null,
+      "dynamic": false,
+      "slots": []
+    },
+    {
+      "cue_id": "s_3_02a",
+      "kind": "script",
+      "text": "Правильный ответ — D. Отравление цианидами. Почему? Цианиды блокируют цитохром-c-оксидазу: кислород есть, но клетка не может его использовать.",
+      "text_sha256": "32c44d9644bb454e92533ca0aee7c8f447f5dc5e19f197e878fe8927a6a63b71",
+      "audio": "audio/orion/s_3_02a.wav",
+      "duration_ms": null,
+      "dynamic": false,
+      "slots": []
+    },
+    {
+      "cue_id": "s_3_03a",
+      "kind": "script",
+      "text": "Правильный ответ — B. Профузное потоотделение и расширение кожных сосудов. Почему? Это стадия снижения температуры, а не подъёма.",
+      "text_sha256": "6372e1c3df7be7ae94eecc0bbcc054106d7fd0aac99d3cf4bae6631fac3ac520",
+      "audio": "audio/orion/s_3_03a.wav",
+      "duration_ms": null,
+      "dynamic": false,
+      "slots": []
+    },
+    {
+      "cue_id": "s_3_04a",
+      "kind": "script",
+      "text": "Правильный ответ — E. Повышение осмотического давления плазмы. Почему? Повышение осмотического давления притягивает воду в сосуды и уменьшает отёк.",
+      "text_sha256": "87b4834f7550b2288a308b1bec71492db6aa694e22c5f7cb18db026284dabea2",
+      "audio": "audio/orion/s_3_04a.wav",
+      "duration_ms": null,
+      "dynamic": false,
+      "slots": []
+    },
+    {
+      "cue_id": "s_3_05a",
+      "kind": "script",
+      "text": "Правильный ответ — A. Цитотоксичность IgG с участием комплемента против антигенов базальной мембраны. Почему? Это II тип гиперчувствительности, а не IgE-зависимый I тип.",
+      "text_sha256": "7e3d85c81aad16f14eb88d9d7aba057e2c799aced53eb3fdfc7d362558634969",
+      "audio": "audio/orion/s_3_05a.wav",
+      "duration_ms": null,
+      "dynamic": false,
+      "slots": []
+    },
+    {
+      "cue_id": "s_3_06a",
+      "kind": "script",
+      "text": "Правильный ответ — E. Расщепление фибрина с образованием D-димера. Почему? Расщепление фибрина — это фибринолиз, а не эффект комплемента.",
+      "text_sha256": "69bf093334223946c1e477b3ba0b1baed2c97dd2be7bf2f97aa03c5faafee676",
+      "audio": "audio/orion/s_3_06a.wav",
+      "duration_ms": null,
+      "dynamic": false,
+      "slots": []
+    },
+    {
+      "cue_id": "s_3_07a",
+      "kind": "script",
+      "text": "Правильный ответ — B. Антигемофильный глобулин A (VIII). Почему? Фактор VIII не витамин-K-зависим; его дефицит даёт гемофилию A.",
+      "text_sha256": "a9ad1d982e01d0a7636c74b49eb4b315f318d123d3f4139b4251144c58f3df3f",
+      "audio": "audio/orion/s_3_07a.wav",
+      "duration_ms": null,
+      "dynamic": false,
+      "slots": []
+    },
+    {
+      "cue_id": "s_3_08a",
+      "kind": "script",
+      "text": "Правильный ответ — C. Повышение концентрации бикарбоната плазмы. Почему? При метаболическом ацидозе бикарбонат снижается, а не растёт.",
+      "text_sha256": "b683c5473f5f6b59e376e1d5c3a9eed501b0aec77416298d67ee2738f4ad70cc",
+      "audio": "audio/orion/s_3_08a.wav",
+      "duration_ms": null,
+      "dynamic": false,
+      "slots": []
+    },
+    {
+      "cue_id": "s_3_09a",
+      "kind": "script",
+      "text": "Правильный ответ — D. Набухание шейных вен. Почему? Набухание шейных вен — признак кардиогенного шока или тампонады, а не гиповолемии.",
+      "text_sha256": "fc11c30df45700eb8d6c3b0d4593002530cff3a0cf71a8c38d0350266f8224b2",
+      "audio": "audio/orion/s_3_09a.wav",
+      "duration_ms": null,
+      "dynamic": false,
+      "slots": []
+    },
+    {
+      "cue_id": "s_3_10a",
+      "kind": "script",
+      "text": "Правильный ответ — A. Образование грануляционной ткани и синтез коллагена. Почему? Грануляционная ткань — это фаза пролиферации, а не воспаления.",
+      "text_sha256": "e3f298e00435bd0b4600083cbf4c05d1eb7441a22e47ca95a117dfa468e2dcaa",
+      "audio": "audio/orion/s_3_10a.wav",
+      "duration_ms": null,
+      "dynamic": false,
+      "slots": []
+    },
+    {
+      "cue_id": "s_3_11a",
+      "kind": "script",
+      "text": "Правильный ответ — E. С-реактивный белок. Почему? С-реактивный белок — неспецифический маркер воспаления, а не опухолевый.",
+      "text_sha256": "cd644129a70399a4bb54c1afe21c0928fa7eeef402a62bb958f96e42c651fb27",
+      "audio": "audio/orion/s_3_11a.wav",
+      "duration_ms": null,
+      "dynamic": false,
+      "slots": []
+    },
+    {
+      "cue_id": "s_3_12a",
+      "kind": "script",
+      "text": "Правильный ответ — C. Ведущим механизмом артериальной гипоксемии является увеличение альвеолярно-артериального градиента по O2. Почему? При чистой гипобарической гипоксии альвеолярно-артериальный градиент не растёт.",
+      "text_sha256": "2a0dfd04403cebdd785ee30b7273f4247d9f480888f2f52bc4139662c075b5e3",
+      "audio": "audio/orion/s_3_12a.wav",
+      "duration_ms": null,
+      "dynamic": false,
+      "slots": []
+    },
+    {
+      "cue_id": "s_3_13a",
+      "kind": "script",
+      "text": "Правильный ответ — E. Ведущим звеном адаптации к невесомости является компенсаторное усиление секреции альдостерона, задерживающего натрий и воду. Почему? В невесомости альдостерон снижается, а не растёт.",
+      "text_sha256": "a9a693866257945ab16b1e62b8ce9a78de79348e2f43724a53b2e03a5e1c501a",
+      "audio": "audio/orion/s_3_13a.wav",
+      "duration_ms": null,
+      "dynamic": false,
+      "slots": []
+    },
+    {
+      "cue_id": "s_3_14a",
+      "kind": "script",
+      "text": "Правильный ответ — B. Основной механизм гибели клетки — прямой разрыв пептидных связей белков; радиолиз воды существенного значения не имеет. Почему? Главный механизм — радиолиз воды и свободные радикалы, а не прямой разрыв белков.",
+      "text_sha256": "0dd2c170b92b3b067f1b65fcf1a7f163868bf808cd1096fe5e1ae27335524e33",
+      "audio": "audio/orion/s_3_14a.wav",
+      "duration_ms": null,
+      "dynamic": false,
+      "slots": []
+    },
+    {
+      "cue_id": "s_3_15a",
+      "kind": "script",
+      "text": "Правильный ответ — D. Быстрая, в течение минут, почечная компенсация с задержкой бикарбоната. Почему? Почки компенсируют часы и сутки, а не минуты.",
+      "text_sha256": "588d732cffb959191d17105529e356364e73bc7c7f8ef8ffcdbde89e7a3b4c03",
+      "audio": "audio/orion/s_3_15a.wav",
+      "duration_ms": null,
+      "dynamic": false,
+      "slots": []
+    },
+    {
+      "cue_id": "s_3_16a",
+      "kind": "script",
+      "text": "Правильный ответ — A. Повышение чувствительности артериального барорефлекса. Почему? При детренированности чувствительность барорефлекса снижается.",
+      "text_sha256": "506de9ec818e92edb6514fee1d35f853b81a952c92c301dcca324ddc0dd76628",
+      "audio": "audio/orion/s_3_16a.wav",
+      "duration_ms": null,
+      "dynamic": false,
+      "slots": []
+    },
+    {
+      "cue_id": "s_3_17a",
+      "kind": "script",
+      "text": "Правильный ответ — E. Пусковым звеном ДВС является первичная активация фибринолиза, а свёртывание активируется вторично. Почему? ДВС начинается со свёртывания, фибринолиз вторичен.",
+      "text_sha256": "6e27dd8709f14c4e5f508ad2c8965835655dabec7c902eeb712b53410491e0a1",
+      "audio": "audio/orion/s_3_17a.wav",
+      "duration_ms": null,
+      "dynamic": false,
+      "slots": []
+    },
+    {
+      "cue_id": "s_3_18a",
+      "kind": "script",
+      "text": "Правильный ответ — C. Повышение нервно-мышечной возбудимости вплоть до тетании. Почему? Тетания — признак гипокальциемии, а не гипокалиемии.",
+      "text_sha256": "9850cebe7e6c023e63dc7246fdaa659ef5a0036d8ea3ae4d2949f5ed80fa92d6",
+      "audio": "audio/orion/s_3_18a.wav",
+      "duration_ms": null,
+      "dynamic": false,
+      "slots": []
+    },
+    {
+      "cue_id": "s_3_19a",
+      "kind": "script",
+      "text": "Правильный ответ — B. Гиперплазия тимуса и лимфоцитоз. Почему? Стресс даёт инволюцию тимуса и лимфопению, а не гиперплазию.",
+      "text_sha256": "c87d90e4ad36f949423b95a6a90ee0cbaf6ee6b582086baca3ecc59fadbbc878",
+      "audio": "audio/orion/s_3_19a.wav",
+      "duration_ms": null,
+      "dynamic": false,
+      "slots": []
+    },
+    {
+      "cue_id": "s_3_20a",
+      "kind": "script",
+      "text": "Правильный ответ — D. Увеличение массы миокарда при артериальной гипертензии. Почему? Кардиомиоциты не делятся: это гипертрофия, а не гиперплазия.",
+      "text_sha256": "f6e633d269445d79b67e8fd22be4e34f160c1cf3f31e5c5dee2693164abb3ae7",
+      "audio": "audio/orion/s_3_20a.wav",
+      "duration_ms": null,
+      "dynamic": false,
+      "slots": []
+    },
+    {
+      "cue_id": "s_3_30",
+      "kind": "script",
+      "text": "Карточки. Ответ.",
+      "text_sha256": "39c762abe1631557c814d78280523edb143b37560e6bc6b378622a26f1e41071",
+      "audio": "audio/orion/s_3_30.wav",
+      "duration_ms": null,
+      "dynamic": false,
+      "slots": []
+    },
+    {
+      "cue_id": "s_3_31",
+      "kind": "script",
+      "text": "Десять секунд. Если сомневаетесь — выберите лучшую версию, но не меняйте карточку.",
+      "text_sha256": "c40afe20b1ba984002daca51482741e241c68157a6075963282575bd565b230a",
+      "audio": "audio/orion/s_3_31.wav",
+      "duration_ms": null,
+      "dynamic": false,
+      "slots": []
+    },
+    {
+      "cue_id": "s_3_32",
+      "kind": "script",
+      "text": "Объяснение. Это плюс один балл. Скажите, почему четыре варианта собрались вместе.",
+      "text_sha256": "74e3d6b3634556ffd9642b48f01f259590f2cd83bc29b4ba0edc8720eb16af67",
+      "audio": "audio/orion/s_3_32.wav",
+      "duration_ms": null,
+      "dynamic": false,
+      "slots": []
+    },
+    {
+      "cue_id": "s_3_33",
+      "kind": "script",
+      "text": "Два балла. Верный ответ. Жюри фиксирует.",
+      "text_sha256": "436946a84a93f320dc63715bb74b1125a9d11ee8125a46745ac872942261da7e",
+      "audio": "audio/orion/s_3_33.wav",
+      "duration_ms": null,
+      "dynamic": false,
+      "slots": []
+    },
+    {
+      "cue_id": "s_3_34",
+      "kind": "script",
+      "text": "Ноль. Ответ не принят. Не страшно: впереди ещё задания.",
+      "text_sha256": "560607bc0c17d1f23ef9334e0ae57a63b2f7e24c2317828d7be614d253c0bbc5",
+      "audio": "audio/orion/s_3_34.wav",
+      "duration_ms": null,
+      "dynamic": false,
+      "slots": []
+    },
+    {
+      "cue_id": "s_3_40",
+      "kind": "script",
+      "text": "Этап третий завершён. Двадцать заданий, двадцать пятёрок. Жюри подводит итог.",
+      "text_sha256": "dba90dee238b89e32a521b132d60be2e2ab82e9bf035e2ab351342baec0f750e",
+      "audio": "audio/orion/s_3_40.wav",
+      "duration_ms": null,
+      "dynamic": false,
+      "slots": []
+    },
+    {
+      "cue_id": "s_3_41",
+      "kind": "script",
+      "text": "Экспедицию покидает экипаж [N].",
+      "text_sha256": "37e699a5710e6f96c29844337f84a4d2bb60f9fc75f32a5f747ee40652c90d13",
+      "audio": "audio/orion/s_3_41.wav",
+      "duration_ms": null,
+      "dynamic": true,
+      "slots": [
+        "N"
+      ]
+    },
+    {
+      "cue_id": "s_3_42",
+      "kind": "script",
+      "text": "Вы остаётесь в зале. Ваши баллы в архиве, ваши ответы — в истории. Аплодисменты.",
+      "text_sha256": "0f884466228b8bcca3571b52e4de467a51281beabc520ed25de12f4a3512d3bd",
+      "audio": "audio/orion/s_3_42.wav",
+      "duration_ms": null,
+      "dynamic": false,
+      "slots": []
+    },
+    {
+      "cue_id": "s_3_43",
+      "kind": "script",
+      "text": "Три экипажа продолжают путь. Впереди — перерыв.",
+      "text_sha256": "e3e9e04c3debf7dff419535d91368d82d87c804f60beca069b22d54fc9a00291",
+      "audio": "audio/orion/s_3_43.wav",
+      "duration_ms": null,
+      "dynamic": false,
+      "slots": []
+    },
+    {
+      "cue_id": "s_b_01",
+      "kind": "script",
+      "text": "Перерыв. Десять минут. Оператор, таймер. Экипажи, у вас есть время выдохнуть, попить воды и посмотреть на табло.",
+      "text_sha256": "fafe8f4ae1b17b0e62ab911263604124d0fdea64b82c78099893e280614bb981",
+      "audio": "audio/orion/s_b_01.wav",
+      "duration_ms": null,
+      "dynamic": false,
+      "slots": []
+    },
+    {
+      "cue_id": "s_b_02",
+      "kind": "script",
+      "text": "Пять минут до конца перерыва.",
+      "text_sha256": "ca8316378ebd4e62a2c0c3046d430dd29d943270e00a650316c0d0fd702a78c8",
+      "audio": "audio/orion/s_b_02.wav",
+      "duration_ms": null,
+      "dynamic": false,
+      "slots": []
+    },
+    {
+      "cue_id": "s_b_03",
+      "kind": "script",
+      "text": "Одна минута. Экипажи — на места.",
+      "text_sha256": "4f1f74ece278299bc680c335ce450b2bf876ab89874e0a71e6344bf50ec50bbc",
+      "audio": "audio/orion/s_b_03.wav",
+      "duration_ms": null,
+      "dynamic": false,
+      "slots": []
+    },
+    {
+      "cue_id": "s_b_10",
+      "kind": "script",
+      "text": "Открытый канал. Вопросы по регламенту, экспедиции и истории кафедры. Научные вопросы — после финала: я не хочу случайно подсказать ответ.",
+      "text_sha256": "a962d00883ef6f477cff3ffdbb74c17cf55975f8dd28186053ff2dc35ba37061",
+      "audio": "audio/orion/s_b_10.wav",
+      "duration_ms": null,
+      "dynamic": false,
+      "slots": []
+    },
+    {
+      "cue_id": "s_b_11",
+      "kind": "script",
+      "text": "К сожалению, я не могу ответить на ваш запрос. Обратитесь к экспертной комиссии или к организаторам олимпиады.",
+      "text_sha256": "7a6191a9c3196780addfcaae38e4a60a2630398cce60ae1d68f979b0fb9dd677",
+      "audio": "audio/orion/s_b_11.wav",
+      "duration_ms": null,
+      "dynamic": false,
+      "slots": []
+    },
+    {
+      "cue_id": "s_b_12",
+      "kind": "script",
+      "text": "Канал закрыт. Три экипажа — на места.",
+      "text_sha256": "a13d31fa83573b5fb4f99fb6927637371732f34ea63820b2c1804339c9740eb8",
+      "audio": "audio/orion/s_b_12.wav",
+      "duration_ms": null,
+      "dynamic": false,
+      "slots": []
+    },
+    {
+      "cue_id": "s_r3_01",
+      "kind": "script",
+      "text": "Третья папка закрыта. Двадцать пятёрок. Один лишний.",
+      "text_sha256": "1cdbae920db99d0a4bc5b15e93db3f13a0c46d78190bfa912405c980023c328c",
+      "audio": "audio/orion/s_r3_01.wav",
+      "duration_ms": null,
+      "dynamic": false,
+      "slots": []
+    },
+    {
+      "cue_id": "s_r3_02",
+      "kind": "script",
+      "text": "Мы научились видеть принцип: четыре варианта — одна семья, пятый — чужой. Это умение пригодится в следующем этапе, где нужно будет стрелять по тёмному полю.",
+      "text_sha256": "2f6ed886c62a19c6615aa324ebc1662a9be7a603d378a0b8dc89fb321ee06997",
+      "audio": "audio/orion/s_r3_02.wav",
+      "duration_ms": null,
+      "dynamic": false,
+      "slots": []
+    },
+    {
+      "cue_id": "s_r3_03",
+      "kind": "script",
+      "text": "Этап четвёртый. «Морской бой».",
+      "text_sha256": "91efb1b984ab10bf231dc9acd7796eac80d8d55f248b328c5a2c58c2f86844d7",
+      "audio": "audio/orion/s_r3_03.wav",
+      "duration_ms": null,
+      "dynamic": false,
+      "slots": []
+    },
+    {
+      "cue_id": "s_4_00",
+      "kind": "script",
+      "text": "Четвёртая папка. «Морской бой». Три экипажа. У каждого — поле пять на пять и свой флот. Флот скрыт: вы не видите чужие корабли, только воду, попадания и промахи.",
+      "text_sha256": "5f449f20969e26d583dbd4c8294c0ee91d1d4b681a53ca99f74c1eb151492f2d",
+      "audio": "audio/orion/s_4_00.wav",
+      "duration_ms": null,
+      "dynamic": false,
+      "slots": []
+    },
+    {
+      "cue_id": "s_4_01",
+      "kind": "script",
+      "text": "Почему морской бой? Потому что в реальной диагностике вы тоже стреляете по тёмному полю. У вас есть гипотезы, но нет полной картины. Каждый выстрел — проверка гипотезы. Попали — получили вопрос. Ответили — корабль ушёл. Не ответили — он утонул.",
+      "text_sha256": "afe321b2e3c378e963cc47ce192554215e91edadb8333328a2f09d5066f603e2",
+      "audio": "audio/orion/s_4_01.wav",
+      "duration_ms": null,
+      "dynamic": false,
+      "slots": []
+    },
+    {
+      "cue_id": "s_4_02",
+      "kind": "script",
+      "text": "Флот: линкор — три клетки, крейсер — две, два катера — по одной. Всего семь клеток. Корабли не соприкасаются сторонами.",
+      "text_sha256": "fa37fa0a441de155803430a2a4594704cbb165d69b2dc536ca25525d55bfd985",
+      "audio": "audio/orion/s_4_02.wav",
+      "duration_ms": null,
+      "dynamic": false,
+      "slots": []
+    },
+    {
+      "cue_id": "s_4_03",
+      "kind": "script",
+      "text": "Три схемы расстановки: A, B, C. Каждому экипажу — своя. Соседи не видят ваших полей.",
+      "text_sha256": "2c6fc254c058701ceaab6cbb38aa3ce8559b8000983e9c60d93dfbf814c87daa",
+      "audio": "audio/orion/s_4_03.wav",
+      "duration_ms": null,
+      "dynamic": false,
+      "slots": []
+    },
+    {
+      "cue_id": "s_4_04",
+      "kind": "script",
+      "text": "Ход: вы называете чужое поле и клетку. Вода — промах, ход переходит. Корабль — дуэль. Вопрос задаётся защищающемуся, а не атакующему.",
+      "text_sha256": "7844e764566048be547765d9150015b1480b439fde54d0792bd1956354c07b60",
+      "audio": "audio/orion/s_4_04.wav",
+      "duration_ms": null,
+      "dynamic": false,
+      "slots": []
+    },
+    {
+      "cue_id": "s_4_05",
+      "kind": "script",
+      "text": "Ответил верно — корабль отведён, защите плюс один, ход переходит. Ответил неверно или молчал — корабль потоплен целиком, атакующий получает баллы за класс и стреляет ещё раз.",
+      "text_sha256": "9220baec2253a7e704d2d0e6153888711e1b4ca413519ba3c70165f458c7a7b1",
+      "audio": "audio/orion/s_4_05.wav",
+      "duration_ms": null,
+      "dynamic": false,
+      "slots": []
+    },
+    {
+      "cue_id": "s_4_06",
+      "kind": "script",
+      "text": "Тип вопроса зависит от корабля. Линкор — видео: назвать процесс и ведущее звено, шестьдесят секунд. Крейсер — схема патогенеза с пропусками, тридцать. Катер — тест или открытый вопрос: тридцать или девяносто секунд.",
+      "text_sha256": "81cca668b3293551400d8741579efcc0a3fc87938ac99278c99d836496999f67",
+      "audio": "audio/orion/s_4_06.wav",
+      "duration_ms": null,
+      "dynamic": false,
+      "slots": []
+    },
+    {
+      "cue_id": "s_4_07",
+      "kind": "script",
+      "text": "Не больше трёх выстрелов подряд. После третьего орудие перегревается, ход переходит. Это шанс для тех, кто защищается.",
+      "text_sha256": "3b74f93a8fab9ebc7819b77af43052735a4fe48d33720ab98736724ff5c12956",
+      "audio": "audio/orion/s_4_07.wav",
+      "duration_ms": null,
+      "dynamic": false,
+      "slots": []
+    },
+    {
+      "cue_id": "s_4_08",
+      "kind": "script",
+      "text": "Три минуты на расстановку. Девятнадцать минут на цикл. Три минуты на подсчёт. Всего двадцать пять минут плюс выбывание.",
+      "text_sha256": "24ea129c223465883a96e1fa76de1881a95f0158254a0b86470f4a22157915c4",
+      "audio": "audio/orion/s_4_08.wav",
+      "duration_ms": null,
+      "dynamic": false,
+      "slots": []
+    },
+    {
+      "cue_id": "s_4_09",
+      "kind": "script",
+      "text": "Время пошло.",
+      "text_sha256": "960c7060b1aa3ee35cfbbb793217ecf4dcd8e9fca7d10935eaec1f3a61e244b4",
+      "audio": "audio/orion/s_4_09.wav",
+      "duration_ms": null,
+      "dynamic": false,
+      "slots": []
+    },
+    {
+      "cue_id": "s_4_10",
+      "kind": "script",
+      "text": "Расстановка. Три минуты. Оператор, поля на экране. Экипажи, спрячьте свои схемы от соседей.",
+      "text_sha256": "bdd444c26ad4a1ee5458fc0bd5381e8ec555278d53fe77debe9ba986616ebbf3",
+      "audio": "audio/orion/s_4_10.wav",
+      "duration_ms": null,
+      "dynamic": false,
+      "slots": []
+    },
+    {
+      "cue_id": "s_4_11",
+      "kind": "script",
+      "text": "Одна минута. Если не успели — используйте схему целиком, не переставляйте корабли.",
+      "text_sha256": "978585d77cf2fb0b0cbe10c29a3473dbaf94b2009fd6526948231695b5e1d8bc",
+      "audio": "audio/orion/s_4_11.wav",
+      "duration_ms": null,
+      "dynamic": false,
+      "slots": []
+    },
+    {
+      "cue_id": "s_4_12",
+      "kind": "script",
+      "text": "Расстановка завершена. Жеребьёвка порядка. Оператор, объявите, кто стреляет первым.",
+      "text_sha256": "60cbe4fc7c56cb032e2b478e08d9d656943e9fad2eff04e2f28f8a6be29b7ca9",
+      "audio": "audio/orion/s_4_12.wav",
+      "duration_ms": null,
+      "dynamic": false,
+      "slots": []
+    },
+    {
+      "cue_id": "s_4_20",
+      "kind": "script",
+      "text": "Экипаж [N], ваш залп. Чьё поле и какой сектор?",
+      "text_sha256": "213fca6d687d8f39293fdf1c28abd01ce668f1db86744d50594b12418cf9328d",
+      "audio": "audio/orion/s_4_20.wav",
+      "duration_ms": null,
+      "dynamic": true,
+      "slots": [
+        "N"
+      ]
+    },
+    {
+      "cue_id": "s_4_21",
+      "kind": "script",
+      "text": "Принято. Открываем клетку.",
+      "text_sha256": "877487ac511aba689a2873a4e28874cfa4dd09a30cb8d3a0580a92ce889ab936",
+      "audio": "audio/orion/s_4_21.wav",
+      "duration_ms": null,
+      "dynamic": false,
+      "slots": []
+    },
+    {
+      "cue_id": "s_4_22",
+      "kind": "script",
+      "text": "Вода. Промах. Ход переходит. Не расстраивайтесь: вы только что исключили одну гипотезу.",
+      "text_sha256": "976218ca7415fbe1d66b6f1df54c8ebc8fea971741e85f57a064ed487598b508",
+      "audio": "audio/orion/s_4_22.wav",
+      "duration_ms": null,
+      "dynamic": false,
+      "slots": []
+    },
+    {
+      "cue_id": "s_4_23",
+      "kind": "script",
+      "text": "Попадание. Дуэль за корабль. Защищается экипаж [N].",
+      "text_sha256": "dcddd0df6640052e131310ea7a2f7e65262b8460282964b944dca341a53aac76",
+      "audio": "audio/orion/s_4_23.wav",
+      "duration_ms": null,
+      "dynamic": true,
+      "slots": [
+        "N"
+      ]
+    },
+    {
+      "cue_id": "s_4_24",
+      "kind": "script",
+      "text": "Третий выстрел. Орудие перегрето. Ход переходит.",
+      "text_sha256": "c1f8d02f25d10c9f78b7892c740718b484b95b72e5d1fcbd529d8ec2ad1f8251",
+      "audio": "audio/orion/s_4_24.wav",
+      "duration_ms": null,
+      "dynamic": false,
+      "slots": []
+    },
+    {
+      "cue_id": "s_4_30",
+      "kind": "script",
+      "text": "Защищается экипаж [N]. Слушайте вопрос.",
+      "text_sha256": "7544de9d659c0013999f8ecbacb0e1b6aa9279aaea898ee0e9435e9422453b4c",
+      "audio": "audio/orion/s_4_30.wav",
+      "duration_ms": null,
+      "dynamic": true,
+      "slots": [
+        "N"
+      ]
+    },
+    {
+      "cue_id": "s_4_31",
+      "kind": "script",
+      "text": "Видеофрагмент. Назовите процесс и ведущее звено. Шестьдесят секунд.",
+      "text_sha256": "e03543440bed6bad55a2da64070144be3cfa22d0947542162082816b66529fda",
+      "audio": "audio/orion/s_4_31.wav",
+      "duration_ms": null,
+      "dynamic": false,
+      "slots": []
+    },
+    {
+      "cue_id": "s_4_32",
+      "kind": "script",
+      "text": "Схема патогенеза. Заполните пропуски. Тридцать секунд.",
+      "text_sha256": "3164d102dd568ee36439976e2358a15c6943625795d185dcdbe0620ebcbbfe17",
+      "audio": "audio/orion/s_4_32.wav",
+      "duration_ms": null,
+      "dynamic": false,
+      "slots": []
+    },
+    {
+      "cue_id": "s_4_33",
+      "kind": "script",
+      "text": "Тест. Четыре варианта. Тридцать секунд.",
+      "text_sha256": "44bed0dd9e878edc1f1ae6db783d6d3c35230272b9d045ff99bd8dfc4f7fb149",
+      "audio": "audio/orion/s_4_33.wav",
+      "duration_ms": null,
+      "dynamic": false,
+      "slots": []
+    },
+    {
+      "cue_id": "s_4_34",
+      "kind": "script",
+      "text": "Открытый вопрос. Девяносто секунд. Отвечайте по существу: механизм, а не пересказ симптомов.",
+      "text_sha256": "8b02aacd02f472c33a57aa338dc77c832c3d1185c4013cd6dc7f66838aa3ee9e",
+      "audio": "audio/orion/s_4_34.wav",
+      "duration_ms": null,
+      "dynamic": false,
+      "slots": []
+    },
+    {
+      "cue_id": "s_4_40",
+      "kind": "script",
+      "text": "Принято. Корабль отведён. Экипаж [N] получает плюс один. Ход переходит.",
+      "text_sha256": "492d5f5a9edad58b9b61376ab2522891a8bfec0ab0e4675f35a76b629cd43a3e",
+      "audio": "audio/orion/s_4_40.wav",
+      "duration_ms": null,
+      "dynamic": true,
+      "slots": [
+        "N"
+      ]
+    },
+    {
+      "cue_id": "s_4_41",
+      "kind": "script",
+      "text": "Ответ не принят. Корабль потоплен. Экипаж [N] получает баллы за класс. Стреляет ещё раз.",
+      "text_sha256": "948f7996540c6d82d23b9af8c923bb3a0550eece54c47e2277f7ddd8080b489f",
+      "audio": "audio/orion/s_4_41.wav",
+      "duration_ms": null,
+      "dynamic": true,
+      "slots": [
+        "N"
+      ]
+    },
+    {
+      "cue_id": "s_4_42",
+      "kind": "script",
+      "text": "Жюри фиксирует число верных пропусков. Корабль — по правилу дуэли: все пропуски верны — отведён, иначе потоплен.",
+      "text_sha256": "047c0daf7efc474f3f8def55546e939fcbb4d06f41d44d60fc8d5dc7d3f62fac",
+      "audio": "audio/orion/s_4_42.wav",
+      "duration_ms": null,
+      "dynamic": false,
+      "slots": []
+    },
+    {
+      "cue_id": "s_4_43",
+      "kind": "script",
+      "text": "Время. Ответа нет. Корабль потоплен. В следующей дуэли у вас будет шанс отыграться.",
+      "text_sha256": "7f8c9a9c37fb8fa8a3a6d6b8c1105adf5379edfde5fb5720a010f3ebffcf31f1",
+      "audio": "audio/orion/s_4_43.wav",
+      "duration_ms": null,
+      "dynamic": false,
+      "slots": []
+    },
+    {
+      "cue_id": "s_4_s1",
+      "kind": "script",
+      "text": "Схема патогенеза. Травма и кровопотеря → [1] → активация симпатоадреналовой системы → спазм периферических сосудов → централизация кровообращения → гипоперфузия органов → [2] → [3]. Тридцать секунд.",
+      "text_sha256": "8844a4eb677e33f8ab4997edd00d09883a49df86d360aade67fbebf6c34a3e7c",
+      "audio": "audio/orion/s_4_s1.wav",
+      "duration_ms": null,
+      "dynamic": true,
+      "slots": [
+        "1",
+        "2",
+        "3"
+      ]
+    },
+    {
+      "cue_id": "s_4_s2",
+      "kind": "script",
+      "text": "Схема патогенеза. Подъём на высоту → снижение атмосферного давления → [1] → падение PaO₂ → [2] → тканевая гипоксия → [3]. Тридцать секунд.",
+      "text_sha256": "06ee6c23104d350addd1903af68ffa8a23476684e527e469af700d80d79b3f8c",
+      "audio": "audio/orion/s_4_s2.wav",
+      "duration_ms": null,
+      "dynamic": true,
+      "slots": [
+        "1",
+        "2",
+        "3"
+      ]
+    },
+    {
+      "cue_id": "s_4_s3",
+      "kind": "script",
+      "text": "Схема патогенеза. Повышение гидростатического давления, снижение онкотического или рост проницаемости → [1] → [2] → отёк. Тридцать секунд.",
+      "text_sha256": "41a14a4ce35c5153b2105941077cd6b5f56956e74a4a1cebf6374747478543ea",
+      "audio": "audio/orion/s_4_s3.wav",
+      "duration_ms": null,
+      "dynamic": true,
+      "slots": [
+        "1",
+        "2"
+      ]
+    },
+    {
+      "cue_id": "s_4_t1",
+      "kind": "script",
+      "text": "Какой ЭКГ-признак типичен для гипокалиемии? A. Удлинение QT; B. Уплощение зубца T и зубец U; C. Высокий остроконечный T; D. Расширение комплекса QRS. Тридцать секунд.",
+      "text_sha256": "3d7e3688d185bc5fb4e7b0b33d7893900bd5e9d3a3a4bb2c3b26e091f66246e1",
+      "audio": "audio/orion/s_4_t1.wav",
+      "duration_ms": null,
+      "dynamic": false,
+      "slots": []
+    },
+    {
+      "cue_id": "s_4_t2",
+      "kind": "script",
+      "text": "Какой набор лабораторных признаков соответствует ДВС? A. Тромбоцитоз и высокий фибриноген; B. Тромбоцитопения, низкий фибриноген, высокий D-димер; C. Изолированное удлинение АЧТВ; D. Высокий гемоглобин. Тридцать секунд.",
+      "text_sha256": "5dbfd9b07be9b632ae6cd8f74a32ba8b4519245cedd94aff253261fe683ea8a6",
+      "audio": "audio/orion/s_4_t2.wav",
+      "duration_ms": null,
+      "dynamic": false,
+      "slots": []
+    },
+    {
+      "cue_id": "s_4_t3",
+      "kind": "script",
+      "text": "Препарат первой линии при анафилаксии с гипотензией? A. Антигистаминный; B. Глюкокортикоид; C. Адреналин внутримышечно; D. Инфузия соды. Тридцать секунд.",
+      "text_sha256": "3b55178c12bdacb3a37d74297aed09bf81032865e2ceb383c34b43383141971b",
+      "audio": "audio/orion/s_4_t3.wav",
+      "duration_ms": null,
+      "dynamic": false,
+      "slots": []
+    },
+    {
+      "cue_id": "s_4_o1",
+      "kind": "script",
+      "text": "Укус осы: отёк шеи, свистящее дыхание, АД семьдесят пять на сорок пять. Что вводить первым? Девяносто секунд.",
+      "text_sha256": "fe387c1e29864914a220eebcdf3f4c6c17cd48ccee72eba4ea5db7bba3b8cad0",
+      "audio": "audio/orion/s_4_o1.wav",
+      "duration_ms": null,
+      "dynamic": false,
+      "slots": []
+    },
+    {
+      "cue_id": "s_4_o2",
+      "kind": "script",
+      "text": "Женщина тридцать два года: к вечеру птоз и двоение, к утру проходит. Механизм? Девяносто секунд.",
+      "text_sha256": "49505aaa8f86e7534b06b3fdf07a3858fcbc438aa86b922e2e5372147d5b3eee",
+      "audio": "audio/orion/s_4_o2.wav",
+      "duration_ms": null,
+      "dynamic": false,
+      "slots": []
+    },
+    {
+      "cue_id": "s_4_o3",
+      "kind": "script",
+      "text": "Мужчина шестьдесят два года: боль в икрах через двести метров, проходит в покое. Механизм? Девяносто секунд.",
+      "text_sha256": "bf7b0418fba7897613926ead720dc5f724ea30a48cd74ddbdf97fe2459ef59a0",
+      "audio": "audio/orion/s_4_o3.wav",
+      "duration_ms": null,
+      "dynamic": false,
+      "slots": []
+    },
+    {
+      "cue_id": "s_4_50",
+      "kind": "script",
+      "text": "Время этапа. Флоты зафиксированы. Подсчёт.",
+      "text_sha256": "8197638782d32c2c82c89632f17285fde7296c49a2313c6d92fd854eb4d9048e",
+      "audio": "audio/orion/s_4_50.wav",
+      "duration_ms": null,
+      "dynamic": false,
+      "slots": []
+    },
+    {
+      "cue_id": "s_4_51",
+      "kind": "script",
+      "text": "Этап четвёртый завершён. Три поля, двенадцать дуэлей. Жюри подводит итог.",
+      "text_sha256": "3cd27c21ee81ba7c704b1663a52deb0633a429b23468a1ce87846e805377e1e1",
+      "audio": "audio/orion/s_4_51.wav",
+      "duration_ms": null,
+      "dynamic": false,
+      "slots": []
+    },
+    {
+      "cue_id": "s_4_52",
+      "kind": "script",
+      "text": "Экспедицию покидает экипаж [N].",
+      "text_sha256": "37e699a5710e6f96c29844337f84a4d2bb60f9fc75f32a5f747ee40652c90d13",
+      "audio": "audio/orion/s_4_52.wav",
+      "duration_ms": null,
+      "dynamic": true,
+      "slots": [
+        "N"
+      ]
+    },
+    {
+      "cue_id": "s_4_53",
+      "kind": "script",
+      "text": "Вы остаётесь в зале. Ваши баллы в архиве, ваши ответы — в истории. Аплодисменты.",
+      "text_sha256": "0f884466228b8bcca3571b52e4de467a51281beabc520ed25de12f4a3512d3bd",
+      "audio": "audio/orion/s_4_53.wav",
+      "duration_ms": null,
+      "dynamic": false,
+      "slots": []
+    },
+    {
+      "cue_id": "s_4_54",
+      "kind": "script",
+      "text": "Два экипажа продолжают путь. Впереди — последний сектор.",
+      "text_sha256": "058dbac2574cccb5467f29234e026a69dacc7285bbbaafa34ecb17a060680774",
+      "audio": "audio/orion/s_4_54.wav",
+      "duration_ms": null,
+      "dynamic": false,
+      "slots": []
+    },
+    {
+      "cue_id": "s_r4_01",
+      "kind": "script",
+      "text": "Четвёртая папка закрыта. Три поля. Двенадцать дуэлей. Мы увидели, как гипотеза превращается в вопрос, а вопрос — в решение.",
+      "text_sha256": "35c15da9d41e1154d044163260f0772d8a3f61b9fcbe8db470f6804a2acecb4c",
+      "audio": "audio/orion/s_r4_01.wav",
+      "duration_ms": null,
+      "dynamic": false,
+      "slots": []
+    },
+    {
+      "cue_id": "s_r4_02",
+      "kind": "script",
+      "text": "Два экипажа дошли до вершины. Дальше — не викторина. Дальше — клинический кейс, где нужно собрать систему из цифр и симптомов.",
+      "text_sha256": "1463909bbfa0e603568b6c179f27383952993899d56ca4146d665f4b950dbbac",
+      "audio": "audio/orion/s_r4_02.wav",
+      "duration_ms": null,
+      "dynamic": false,
+      "slots": []
+    },
+    {
+      "cue_id": "s_r4_03",
+      "kind": "script",
+      "text": "Пятый этап. «Последний сектор».",
+      "text_sha256": "44f2d68bab36b5a4a0a50ff27cd51287e038d684b92cc60b15622f1c2f24299d",
+      "audio": "audio/orion/s_r4_03.wav",
+      "duration_ms": null,
+      "dynamic": false,
+      "slots": []
+    },
+    {
+      "cue_id": "s_5_00",
+      "kind": "script",
+      "text": "Пятый этап. «Последний сектор». Финал. Две команды. Один клинический кейс. Счёт — с нуля.",
+      "text_sha256": "b029d944ff58651afd34a635063642fa276defc2cfd96d372b18ddd80da45d6e",
+      "audio": "audio/orion/s_5_00.wav",
+      "duration_ms": null,
+      "dynamic": false,
+      "slots": []
+    },
+    {
+      "cue_id": "s_5_01",
+      "kind": "script",
+      "text": "Это не викторина. Это ситуационная задача. У вас будут данные, как у врача: давление, пульс, лаборатория. Вы должны собрать из них систему: что произошло, почему и что делать.",
+      "text_sha256": "fed40f50b6237073fae72d4a2407c8e10c2057c963f74715db8ebd5283b57f81",
+      "audio": "audio/orion/s_5_01.wav",
+      "duration_ms": null,
+      "dynamic": false,
+      "slots": []
+    },
+    {
+      "cue_id": "s_5_02",
+      "kind": "script",
+      "text": "Шесть секторов: Огонь, Насос, Кровь, Почки, Дыхание, Тактика. Команда выбирает сектор, отвечает, соперник может перехватить. Шестьдесят секунд на ответ, тридцать — на перехват.",
+      "text_sha256": "553eb71388fa1ee363e32c3ce5b941bc4618640c7754641923a578e5b6e1ab7f",
+      "audio": "audio/orion/s_5_02.wav",
+      "duration_ms": null,
+      "dynamic": false,
+      "slots": []
+    },
+    {
+      "cue_id": "s_5_03",
+      "kind": "script",
+      "text": "После шести секторов — ставка. До трёх баллов. Побеждает тот, кто видит систему, а не отдельные симптомы.",
+      "text_sha256": "198885c05b6eadd3ec11941d166ed0fe0b726dbedebe1c534f6d7792be1881cd",
+      "audio": "audio/orion/s_5_03.wav",
+      "duration_ms": null,
+      "dynamic": false,
+      "slots": []
+    },
+    {
+      "cue_id": "s_5_04",
+      "kind": "script",
+      "text": "Кейс основан на современной боевой травме, включая опыт специальной военной операции. Это учебный материал; политических оценок здесь нет. Уважение к пациенту и врачам — часть игры.",
+      "text_sha256": "0b4457a404093ab91eec62e41cc6f7c2cd249f09662d9ca8f45bca9940553902",
+      "audio": "audio/orion/s_5_04.wav",
+      "duration_ms": null,
+      "dynamic": false,
+      "slots": []
+    },
+    {
+      "cue_id": "s_5_10",
+      "kind": "script",
+      "text": "Боец, двадцать четыре года. Мино-взрывная травма. Доставлен через сорок минут после ранения. Множественные осколочные ранения обеих нижних конечностей, закрытая травма груди, контузия. На правом бедре жгут, повязки промокли. Сознание спутанное.",
+      "text_sha256": "fb353235f32afa3385ae75c34b095ff0567a44ab778a03e2b0f4ae4b9f07b7d5",
+      "audio": "audio/orion/s_5_10.wav",
+      "duration_ms": null,
+      "dynamic": false,
+      "slots": []
+    },
+    {
+      "cue_id": "s_5_11",
+      "kind": "script",
+      "text": "Он бледный, холодный, влажный. Давление — восемьдесят на пятьдесят. Пульс — сто тридцать. Дыхание — двадцать восемь. Сатурация — девяносто два процента на десяти литрах кислорода. Температура — тридцать пять и две. Это шок.",
+      "text_sha256": "dedd1e0f64af940fe3484af38f101ed94da5a46685aeae0e476eb2d3f3e2fbfa",
+      "audio": "audio/orion/s_5_11.wav",
+      "duration_ms": null,
+      "dynamic": false,
+      "slots": []
+    },
+    {
+      "cue_id": "s_5_12",
+      "kind": "script",
+      "text": "Живот мягкий. Моча тёмная, двадцать миллилитров за два часа. В лёгких справа дыхание ослаблено, перкуторно — притупление.",
+      "text_sha256": "7ba336acb033e5a7db1ff4448a09cd1f8f396f2b532ccdac2d81bfc7a5711ad9",
+      "audio": "audio/orion/s_5_12.wav",
+      "duration_ms": null,
+      "dynamic": false,
+      "slots": []
+    },
+    {
+      "cue_id": "s_5_13",
+      "kind": "script",
+      "text": "Лаборатория: гемоглобин семьдесят два, тромбоциты восемьдесят пять, фибриноген один и один, МНО один и семь, D-димер восемь, лактат шесть и пять, pH семь и двадцать два, дефицит оснований минус девять, калий шесть, креатинин сто девяносто, КФК шесть тысяч, ионизированный кальций ноль девяносто пять.",
+      "text_sha256": "3b78ef3ffa3f2b0fa7c8db3f2a423afdea9ec6baef68dd09692ac82622d1d2ca",
+      "audio": "audio/orion/s_5_13.wav",
+      "duration_ms": null,
+      "dynamic": false,
+      "slots": []
+    },
+    {
+      "cue_id": "s_5_14",
+      "kind": "script",
+      "text": "Что это значит? Это не набор цифр. Это история о том, как организм теряет кровь, тепло и способность свертываться. Соберите её.",
+      "text_sha256": "89b1484d986477874605263b745f58acd3622da53d15d7711e3cd8567339dd79",
+      "audio": "audio/orion/s_5_14.wav",
+      "duration_ms": null,
+      "dynamic": false,
+      "slots": []
+    },
+    {
+      "cue_id": "s_5_20",
+      "kind": "script",
+      "text": "Экипаж [N], выбирайте сектор. Помните: вы выбираете не «лёгкий» вопрос, а часть системы.",
+      "text_sha256": "2a9ad16cf22f86118f8aad276074cf1c5a6fac1811094659a89253230f39f233",
+      "audio": "audio/orion/s_5_20.wav",
+      "duration_ms": null,
+      "dynamic": true,
+      "slots": [
+        "N"
+      ]
+    },
+    {
+      "cue_id": "s_5_21",
+      "kind": "script",
+      "text": "Сектор выбран. Слушайте вопрос. Шестьдесят секунд.",
+      "text_sha256": "a1208bf55c24755c1c3604377f553b33a5156fb4b4c6e2dc1f787a4cd4701fbb",
+      "audio": "audio/orion/s_5_21.wav",
+      "duration_ms": null,
+      "dynamic": false,
+      "slots": []
+    },
+    {
+      "cue_id": "s_5_s1",
+      "kind": "script",
+      "text": "Сектор «Огонь». Назовите ведущий синдром, его три главных патогенетических компонента и сортировочную группу. Шестьдесят секунд.",
+      "text_sha256": "42e13a739df4082f1cc2afae485f19c6a6af6d2fe023c11190737544b0b1bcb8",
+      "audio": "audio/orion/s_5_s1.wav",
+      "duration_ms": null,
+      "dynamic": false,
+      "slots": []
+    },
+    {
+      "cue_id": "s_5_s2",
+      "kind": "script",
+      "text": "Сектор «Насос». Почему при пульсе сто тридцать давление всё равно восемьдесят на пятьдесят? Какие компенсаторные механизмы включены и почему они не спасают? Шестьдесят секунд.",
+      "text_sha256": "5574f297ded7f49fe11fe1bc50f5b73e43b89db21ceb908746211aba466d563b",
+      "audio": "audio/orion/s_5_s2.wav",
+      "duration_ms": null,
+      "dynamic": false,
+      "slots": []
+    },
+    {
+      "cue_id": "s_5_s3",
+      "kind": "script",
+      "text": "Сектор «Кровь». Объясните профиль: гемоглобин семьдесят два, тромбоциты восемьдесят пять, фибриноген один и один, МНО один и семь, D-димер восемь. Какой механизм и что его усугубляет? Шестьдесят секунд.",
+      "text_sha256": "dec2c9aa509005a51b4d9e394411e282f2cb6bda7266dd95fbbd629af8143dd5",
+      "audio": "audio/orion/s_5_s3.wav",
+      "duration_ms": null,
+      "dynamic": false,
+      "slots": []
+    },
+    {
+      "cue_id": "s_5_s4",
+      "kind": "script",
+      "text": "Сектор «Почки». Почему моча тёмная, калий шесть, креатинин сто девяносто, КФК шесть тысяч? Что происходит и чем это опасно? Шестьдесят секунд.",
+      "text_sha256": "42a67b9493c3a3580a3aa8851ba8eb3f42252e736aa1c8fe772c9dea149f6f9c",
+      "audio": "audio/orion/s_5_s4.wav",
+      "duration_ms": null,
+      "dynamic": false,
+      "slots": []
+    },
+    {
+      "cue_id": "s_5_s5",
+      "kind": "script",
+      "text": "Сектор «Дыхание». Сатурация девяносто два процента на десяти литрах кислорода, дыхание двадцать восемь. Назовите возможные причины и что исключить в первую очередь. Шестьдесят секунд.",
+      "text_sha256": "e4ba59e16c76d1170a4084aa0267b3e54e53962ef3708a3d9369ca18e0cef91d",
+      "audio": "audio/orion/s_5_s5.wav",
+      "duration_ms": null,
+      "dynamic": false,
+      "slots": []
+    },
+    {
+      "cue_id": "s_5_s6",
+      "kind": "script",
+      "text": "Сектор «Тактика». Назовите пять первых действий и объясните, почему большая инфузия кристаллоидов опасна. Шестьдесят секунд.",
+      "text_sha256": "3bb25cca4bb538eea8eba28c9a2343de399719cfd015f445b96cb78a7fd7d48b",
+      "audio": "audio/orion/s_5_s6.wav",
+      "duration_ms": null,
+      "dynamic": false,
+      "slots": []
+    },
+    {
+      "cue_id": "s_5_30",
+      "kind": "script",
+      "text": "Время. Ответ.",
+      "text_sha256": "bb81ccc79af51a72976b17c9705bac4ddb6b33fe7fc3e819322c67ffdc1a858e",
+      "audio": "audio/orion/s_5_30.wav",
+      "duration_ms": null,
+      "dynamic": false,
+      "slots": []
+    },
+    {
+      "cue_id": "s_5_31",
+      "kind": "script",
+      "text": "Верно. Баллы — на табло. Сектор закрыт.",
+      "text_sha256": "b9d4922de48ac7ef4d82697cc009ee4133ba75500c2a0998c641eb6f61a7a68d",
+      "audio": "audio/orion/s_5_31.wav",
+      "duration_ms": null,
+      "dynamic": false,
+      "slots": []
+    },
+    {
+      "cue_id": "s_5_32",
+      "kind": "script",
+      "text": "Неверно. Перехват. Экипаж [M], тридцать секунд. У вас есть шанс забрать этот сектор.",
+      "text_sha256": "1b2728e395e39635774be89ab8de90e38cd7cb5dfedb6e30a59580a092301afc",
+      "audio": "audio/orion/s_5_32.wav",
+      "duration_ms": null,
+      "dynamic": true,
+      "slots": [
+        "M"
+      ]
+    },
+    {
+      "cue_id": "s_5_33",
+      "kind": "script",
+      "text": "Перехват принят. Баллы — на табло. Сектор закрыт.",
+      "text_sha256": "24e31ae5ca2bcde3e04b00edb37142eceb2217175646d9ba83a3b3bcf6257032",
+      "audio": "audio/orion/s_5_33.wav",
+      "duration_ms": null,
+      "dynamic": false,
+      "slots": []
+    },
+    {
+      "cue_id": "s_5_34",
+      "kind": "script",
+      "text": "Сектор закрыт. Право выбора — у экипажа [M].",
+      "text_sha256": "a96da0f35f33184bc2f34d5137d8374c436a55c1aed9d293d3a20fc4517de1dd",
+      "audio": "audio/orion/s_5_34.wav",
+      "duration_ms": null,
+      "dynamic": true,
+      "slots": [
+        "M"
+      ]
+    },
+    {
+      "cue_id": "s_5_s1a",
+      "kind": "script",
+      "text": "Правильный ответ: травматический шок — сочетание кровопотери, боли и токсемии. Сортировка — первая, красная. Организм ещё борется, но уже на пределе.",
+      "text_sha256": "1abe0a000e65d95fb379b0d6cf906b44ae00143f9f418444b811a144bff69a37",
+      "audio": "audio/orion/s_5_s1a.wav",
+      "duration_ms": null,
+      "dynamic": false,
+      "slots": []
+    },
+    {
+      "cue_id": "s_5_s2a",
+      "kind": "script",
+      "text": "Правильный ответ: кровопотеря снижает венозный возврат и ударный объём. Тахикардия и вазоконстрикция компенсируют, но при продолжающейся кровопотере истощаются. Централизация спасает мозг и сердце ценой почек и кишечника.",
+      "text_sha256": "54e38d08fd7ebdf58923d20287684eaeacf46c07c66df995b2a996f7c4b1d9e5",
+      "audio": "audio/orion/s_5_s2a.wav",
+      "duration_ms": null,
+      "dynamic": false,
+      "slots": []
+    },
+    {
+      "cue_id": "s_5_s3a",
+      "kind": "script",
+      "text": "Правильный ответ: травма-индуцированная коагулопатия, ДВС. Тканевой фактор, повреждение эндотелия, ацидоз и гипотермия запускают потребление факторов и тромбоцитов, а фибринолиз активируется вторично.",
+      "text_sha256": "ffc5c5b829ca15535cde98ab45da3b0c69e2e026f95dacdcfc2c27d79c160085",
+      "audio": "audio/orion/s_5_s3a.wav",
+      "duration_ms": null,
+      "dynamic": false,
+      "slots": []
+    },
+    {
+      "cue_id": "s_5_s4a",
+      "kind": "script",
+      "text": "Правильный ответ: рабдомиолиз. Миоглобин повреждает канальцы, на фоне шока развивается острое повреждение почек; ацидоз и разрушение клеток дают гиперкалиемию с риском аритмии.",
+      "text_sha256": "0740f165e7e44641db4668bf8b6875768ffed013fa9d063b3159c569b4443ae4",
+      "audio": "audio/orion/s_5_s4a.wav",
+      "duration_ms": null,
+      "dynamic": false,
+      "slots": []
+    },
+    {
+      "cue_id": "s_5_s5a",
+      "kind": "script",
+      "text": "Правильный ответ: травма груди, ушиб лёгких, гемоторакс или пневмоторакс, аспирация, ARDS, шок и анемия. В первую очередь исключить напряжённый пневмоторакс и гемоторакс; при подозрении — декомпрессия или дренирование.",
+      "text_sha256": "0c04b6e8e7a92527f3d9b4f6b56853e3fa2ab75c13aae126ea13341118b4a6c5",
+      "audio": "audio/orion/s_5_s5a.wav",
+      "duration_ms": null,
+      "dynamic": false,
+      "slots": []
+    },
+    {
+      "cue_id": "s_5_s6a",
+      "kind": "script",
+      "text": "Правильный ответ: остановить кровотечение, обеспечить дыхание, согреть, переливать кровь, СЗП и тромбоциты в близком к один к одному к одному соотношении, добавить транексам и кальций. Большие объёмы кристаллоидов усиливают гемодилюцию, гипотермию и ацидоз.",
+      "text_sha256": "67aacc7c422fd24eb3a5f08a462d03bf4a7625136cb2553d3c35d030f166834a",
+      "audio": "audio/orion/s_5_s6a.wav",
+      "duration_ms": null,
+      "dynamic": false,
+      "slots": []
+    },
+    {
+      "cue_id": "s_5_40",
+      "kind": "script",
+      "text": "Ставка. Каждый экипаж ставит до трёх баллов. Это последний шанс изменить счёт.",
+      "text_sha256": "616f6eaff96d5673570378e34371fcf6a2622fa7ae33a91e30949c5e8b694b3f",
+      "audio": "audio/orion/s_5_40.wav",
+      "duration_ms": null,
+      "dynamic": false,
+      "slots": []
+    },
+    {
+      "cue_id": "s_5_41",
+      "kind": "script",
+      "text": "Вопрос. Сформулируйте главную цель damage control resuscitation и назовите три принципа.",
+      "text_sha256": "acd4ce12d03df8e7eb678c0a132372308009c6060375ab0fa316a554d895fa83",
+      "audio": "audio/orion/s_5_41.wav",
+      "duration_ms": null,
+      "dynamic": false,
+      "slots": []
+    },
+    {
+      "cue_id": "s_5_42",
+      "kind": "script",
+      "text": "Ставка принята. Три минуты. Думайте как команда.",
+      "text_sha256": "46edf08bc5029ffca108b29fad518438d013423507456757e65ebacc10673b60",
+      "audio": "audio/orion/s_5_42.wav",
+      "duration_ms": null,
+      "dynamic": false,
+      "slots": []
+    },
+    {
+      "cue_id": "s_5_43",
+      "kind": "script",
+      "text": "Время. Ответ.",
+      "text_sha256": "bb81ccc79af51a72976b17c9705bac4ddb6b33fe7fc3e819322c67ffdc1a858e",
+      "audio": "audio/orion/s_5_43.wav",
+      "duration_ms": null,
+      "dynamic": false,
+      "slots": []
+    },
+    {
+      "cue_id": "s_5_44",
+      "kind": "script",
+      "text": "Ставка сыграла. Плюс ставка. Иногда последний риск решает всё.",
+      "text_sha256": "f549fe28b18129e5700114fedc8b425910854f15413f8551ceeef587e63c82e4",
+      "audio": "audio/orion/s_5_44.wav",
+      "duration_ms": null,
+      "dynamic": false,
+      "slots": []
+    },
+    {
+      "cue_id": "s_5_45",
+      "kind": "script",
+      "text": "Ставка не сыграла. Минус ставка. Но у вас ещё есть время на финальный ответ.",
+      "text_sha256": "ba5d3c9b88b3ceb6809f2c6dae7728168fb4b7126ddee2e92f6471f1bfd2c7f1",
+      "audio": "audio/orion/s_5_45.wav",
+      "duration_ms": null,
+      "dynamic": false,
+      "slots": []
+    },
+    {
+      "cue_id": "s_5_50",
+      "kind": "script",
+      "text": "Финал завершён. Счёт — на табло.",
+      "text_sha256": "84c161aee16a86e89c68bb22197c1f25d013ecdc15cfaeeb49c75f50f9f33a8d",
+      "audio": "audio/orion/s_5_50.wav",
+      "duration_ms": null,
+      "dynamic": false,
+      "slots": []
+    },
+    {
+      "cue_id": "s_5_51",
+      "kind": "script",
+      "text": "Победитель — экипаж [N].",
+      "text_sha256": "52cdecc67305d8a02971c53a9ca277ab71958e988cbfb8ef8793982ea33de5a1",
+      "audio": "audio/orion/s_5_51.wav",
+      "duration_ms": null,
+      "dynamic": true,
+      "slots": [
+        "N"
+      ]
+    },
+    {
+      "cue_id": "s_5_52",
+      "kind": "script",
+      "text": "Равенство. Тай-брейк. Вопрос: назовите три компонента летальной триады. Первый верный ответ.",
+      "text_sha256": "6ec3a12e963f8bca637592545573d380939057539ea767cc8eebe44a79076578",
+      "audio": "audio/orion/s_5_52.wav",
+      "duration_ms": null,
+      "dynamic": false,
+      "slots": []
+    },
+    {
+      "cue_id": "s_5_53",
+      "kind": "script",
+      "text": "Ответ принят. Победитель — экипаж [N].",
+      "text_sha256": "f9bd8b3d0a7f610f32674f926efaa5c66279f1e35d0a31deea1d6165d0bca1a9",
+      "audio": "audio/orion/s_5_53.wav",
+      "duration_ms": null,
+      "dynamic": true,
+      "slots": [
+        "N"
+      ]
+    },
+    {
+      "cue_id": "s_6_00",
+      "kind": "script",
+      "text": "Экспедиция завершена. Шесть экипажей. Пять этапов. Одна вершина.",
+      "text_sha256": "e1e949af1c1c4de218ca060b9d338ae6752995e2742ca2e45ae3690b0c42ddaf",
+      "audio": "audio/orion/s_6_00.wav",
+      "duration_ms": null,
+      "dynamic": false,
+      "slots": []
+    },
+    {
+      "cue_id": "s_6_01",
+      "kind": "script",
+      "text": "Вы видели, как ошибается архив, как организм теряет равновесие, как из пяти вариантов один врёт, как из тёмного поля появляется корабль. Это и есть патофизиология: наука о том, как ломается система и как её собрать.",
+      "text_sha256": "15d60bb0ec05bcbc4f28c7fa402235de13b9d166c8a164fad22541baf82fff4a",
+      "audio": "audio/orion/s_6_01.wav",
+      "duration_ms": null,
+      "dynamic": false,
+      "slots": []
+    },
+    {
+      "cue_id": "s_6_02",
+      "kind": "script",
+      "text": "Выбывшие остаются в архиве. Победитель — в бортовом журнале. Но сегодня выиграли все, кто дошёл до конца.",
+      "text_sha256": "ddcdd1cd26c2886924b94891cd5e411074fb1b67e9fbe38ef2df140e9bf4205c",
+      "audio": "audio/orion/s_6_02.wav",
+      "duration_ms": null,
+      "dynamic": false,
+      "slots": []
+    },
+    {
+      "cue_id": "s_6_03",
+      "kind": "script",
+      "text": "Слово — экспертной комиссии.",
+      "text_sha256": "601184f6b06140ff6fe2e10b89de29e5f4b374f8dc04062c1cda58c0e33949b9",
+      "audio": "audio/orion/s_6_03.wav",
+      "duration_ms": null,
+      "dynamic": false,
+      "slots": []
+    },
+    {
+      "cue_id": "s_6_04",
+      "kind": "script",
+      "text": "Аплодисменты всем экипажам. Аплодисменты жюри и организаторам.",
+      "text_sha256": "df938b16c1ccfbfc70693619a294d32fcf23c0d2f34789b3fe04cc48e312cf1a",
+      "audio": "audio/orion/s_6_04.wav",
+      "duration_ms": null,
+      "dynamic": false,
+      "slots": []
+    },
+    {
+      "cue_id": "s_6_05",
+      "kind": "script",
+      "text": "Поздравляю. Архив вскрыт. Но это не конец. Это — отметка на карте. Экспедиция продолжается.",
+      "text_sha256": "2bee63d6bf5dda64a4a0ac6082e659995cb6d25957fb4de192df7726d7ba25c8",
+      "audio": "audio/orion/s_6_05.wav",
+      "duration_ms": null,
+      "dynamic": false,
+      "slots": []
+    },
+    {
+      "cue_id": "s_6_06",
+      "kind": "script",
+      "text": "Орион отключает канал. До следующей связи.",
+      "text_sha256": "66a6dc206082a0076203d3891b3fe08537deaed9a577393a6dc93b2cdf7e67c3",
+      "audio": "audio/orion/s_6_06.wav",
+      "duration_ms": null,
+      "dynamic": false,
+      "slots": []
+    },
+    {
+      "cue_id": "q_stages",
+      "kind": "qa",
+      "text": "Пять этапов. Четыре отборочных и финал.",
+      "text_sha256": "b13d3308575b4372606358d420707211da5d4f44d0178b9c9616612186807458",
+      "audio": "audio/orion/q_stages.wav",
+      "duration_ms": null,
+      "dynamic": false,
+      "slots": []
+    },
+    {
+      "cue_id": "q_teams",
+      "kind": "qa",
+      "text": "На старте шесть экипажей. После каждого этапа остаётся на один меньше. В финале — две команды.",
+      "text_sha256": "cb90c7b5b517d552370e10d4796c0ae18aa7d11c89cb5e4b418e28ed24f0cddc",
+      "audio": "audio/orion/q_teams.wav",
+      "duration_ms": null,
+      "dynamic": false,
+      "slots": []
+    },
+    {
+      "cue_id": "q_elimination",
+      "kind": "qa",
+      "text": "По баллам текущего этапа. При равенстве — по общему счёту, затем дополнительный вопрос.",
+      "text_sha256": "f7299748d3e1ebe87d6157cd033671c6f9355e734f9fc9a218e83afa1721879a",
+      "audio": "audio/orion/q_elimination.wav",
+      "duration_ms": null,
+      "dynamic": false,
+      "slots": []
+    },
+    {
+      "cue_id": "q_eliminated_team",
+      "kind": "qa",
+      "text": "Команда остаётся в зале как зритель и группа поддержки. Её баллы фиксируются, позывной остаётся в архиве.",
+      "text_sha256": "cb7906e261c26a83a403eb3e22277817140c73b1261eb8daa080d47ded3e8b7e",
+      "audio": "audio/orion/q_eliminated_team.wav",
+      "duration_ms": null,
+      "dynamic": false,
+      "slots": []
+    },
+    {
+      "cue_id": "q_time_case",
+      "kind": "qa",
+      "text": "Сорок пять секунд на дело.",
+      "text_sha256": "c51026ba1a6456956da7b1c2ed9842e40c71f144e9b052720ef9be01c32a74f2",
+      "audio": "audio/orion/q_time_case.wav",
+      "duration_ms": null,
+      "dynamic": false,
+      "slots": []
+    },
+    {
+      "cue_id": "q_case_points",
+      "kind": "qa",
+      "text": "Три балла за точное исправление, один — за место ошибки, ноль — мимо.",
+      "text_sha256": "9dbab6afeb04ed77d46d65250d0d6b9849d7de22f7c9f0a5f521b794fb69a654",
+      "audio": "audio/orion/q_case_points.wav",
+      "duration_ms": null,
+      "dynamic": false,
+      "slots": []
+    },
+    {
+      "cue_id": "q_hint_cost",
+      "kind": "qa",
+      "text": "Одна подсказка — минус один балл. На дело даётся две подсказки.",
+      "text_sha256": "f07586d222621f6e02af2ecc79f0bd4ecc1dc0d4d4b0c3632451831077f8158d",
+      "audio": "audio/orion/q_hint_cost.wav",
+      "duration_ms": null,
+      "dynamic": false,
+      "slots": []
+    },
+    {
+      "cue_id": "q_interception",
+      "kind": "qa",
+      "text": "Если команда не справилась, следующая может забрать один балл за место ошибки. Тридцать секунд.",
+      "text_sha256": "73fe25629a36550792ab5d0011ae38e369c4374faae483d58508c244503b52da",
+      "audio": "audio/orion/q_interception.wav",
+      "duration_ms": null,
+      "dynamic": false,
+      "slots": []
+    },
+    {
+      "cue_id": "q_bet",
+      "kind": "qa",
+      "text": "Последнее дело первого этапа. Команда ставит до трёх баллов; при победе ставка удваивается.",
+      "text_sha256": "6f7fb541124e830644e1b28c01e9c5413e4371c18cb836ba9ae6058fb35cd145",
+      "audio": "audio/orion/q_bet.wav",
+      "duration_ms": null,
+      "dynamic": false,
+      "slots": []
+    },
+    {
+      "cue_id": "q_cards_count",
+      "kind": "qa",
+      "text": "Пятнадцать карточек.",
+      "text_sha256": "4dcbd4080a8708c54ccf9bf50b4bf63fcc5697eb331c86c3a57dfae35f37104a",
+      "audio": "audio/orion/q_cards_count.wav",
+      "duration_ms": null,
+      "dynamic": false,
+      "slots": []
+    },
+    {
+      "cue_id": "q_time_card",
+      "kind": "qa",
+      "text": "Двадцать секунд на просмотр и шестьдесят на обсуждение.",
+      "text_sha256": "4a1de41d03e0a5590158a48c45aa31719c1b39cbbec0ea11371f9d5552eab8ad",
+      "audio": "audio/orion/q_time_card.wav",
+      "duration_ms": null,
+      "dynamic": false,
+      "slots": []
+    },
+    {
+      "cue_id": "q_card_points",
+      "kind": "qa",
+      "text": "До четырёх баллов: процесс, определение, этиология, патогенез. Плюс один за разбор показателя.",
+      "text_sha256": "5e21e5ade9b805635ac44dee4954d6500228d0cc8a764cbcf68171aca18e58db",
+      "audio": "audio/orion/q_card_points.wav",
+      "duration_ms": null,
+      "dynamic": false,
+      "slots": []
+    },
+    {
+      "cue_id": "q_tasks_count",
+      "kind": "qa",
+      "text": "Двадцать заданий.",
+      "text_sha256": "e75fe15dd86ff35d9f9c8ee9ad85274a13dcc3f54d7a7bf64caf938279b50531",
+      "audio": "audio/orion/q_tasks_count.wav",
+      "duration_ms": null,
+      "dynamic": false,
+      "slots": []
+    },
+    {
+      "cue_id": "q_time_task",
+      "kind": "qa",
+      "text": "Тридцать секунд на задание.",
+      "text_sha256": "86d0ec2fc0478cf47d40a63a6b408a08568384f1365d791fae1e0a8a7f9fc767",
+      "audio": "audio/orion/q_time_task.wav",
+      "duration_ms": null,
+      "dynamic": false,
+      "slots": []
+    },
+    {
+      "cue_id": "q_task_points",
+      "kind": "qa",
+      "text": "Два балла за верный ответ и плюс один за объяснение.",
+      "text_sha256": "b3bedf2d31f5471022573266598b08dc69c08846ac089fe698b43503b4434351",
+      "audio": "audio/orion/q_task_points.wav",
+      "duration_ms": null,
+      "dynamic": false,
+      "slots": []
+    },
+    {
+      "cue_id": "q_fifth_extra",
+      "kind": "qa",
+      "text": "Пять формулировок. Четыре держатся вместе по механизму, одна — лишняя.",
+      "text_sha256": "2ad406f49cf2cd7447d2526ba849770df8ed6d6e30787727f553b770769187c3",
+      "audio": "audio/orion/q_fifth_extra.wav",
+      "duration_ms": null,
+      "dynamic": false,
+      "slots": []
+    },
+    {
+      "cue_id": "q_fields",
+      "kind": "qa",
+      "text": "Три поля — по одному на каждый из трёх экипажей.",
+      "text_sha256": "7955c5e0d6c6befe55e1a86aeb387ba2cb0c12382d5c3f9f99772f9aa44e952d",
+      "audio": "audio/orion/q_fields.wav",
+      "duration_ms": null,
+      "dynamic": false,
+      "slots": []
+    },
+    {
+      "cue_id": "q_field_size",
+      "kind": "qa",
+      "text": "Пять на пять. Двадцать пять клеток.",
+      "text_sha256": "8fa397912a4dfcf0429247e7d71686e6434bd9cf646a05ac5c488f7f0469af43",
+      "audio": "audio/orion/q_field_size.wav",
+      "duration_ms": null,
+      "dynamic": false,
+      "slots": []
+    },
+    {
+      "cue_id": "q_fleet",
+      "kind": "qa",
+      "text": "Линкор на три клетки, крейсер на две и два катера по одной. Всего семь клеток.",
+      "text_sha256": "35871a534d59c65dd110eb5a371ce7c0ad8573dcf78eeb66071ad6906ace7054",
+      "audio": "audio/orion/q_fleet.wav",
+      "duration_ms": null,
+      "dynamic": false,
+      "slots": []
+    },
+    {
+      "cue_id": "q_duels_count",
+      "kind": "qa",
+      "text": "Двенадцать дуэлей — по четыре корабля на три команды.",
+      "text_sha256": "53ea2dbbe87f8182d844183e11080803834fe22075c3d04447886e61a1af52b9",
+      "audio": "audio/orion/q_duels_count.wav",
+      "duration_ms": null,
+      "dynamic": false,
+      "slots": []
+    },
+    {
+      "cue_id": "q_hit",
+      "kind": "qa",
+      "text": "Попадание — это дуэль. Защищающийся отвечает на вопрос.",
+      "text_sha256": "f26887a8173e243755150e568ac16b218ec27180d8375a688c7017e5cb1e2ef4",
+      "audio": "audio/orion/q_hit.wav",
+      "duration_ms": null,
+      "dynamic": false,
+      "slots": []
+    },
+    {
+      "cue_id": "q_correct_defense",
+      "kind": "qa",
+      "text": "Корабль отведён, защищающийся получает плюс один, ход переходит.",
+      "text_sha256": "81f5f787b329c9bfbbc730de4732fd31e9643690f6f571d7a1a15c72d304b8b2",
+      "audio": "audio/orion/q_correct_defense.wav",
+      "duration_ms": null,
+      "dynamic": false,
+      "slots": []
+    },
+    {
+      "cue_id": "q_wrong_defense",
+      "kind": "qa",
+      "text": "Корабль потоплен целиком. Атакующий получает баллы за класс и стреляет ещё раз.",
+      "text_sha256": "8dc5bd2e929439c738ba208128ac263057ba9155d2d67b6fde20009db53f3d36",
+      "audio": "audio/orion/q_wrong_defense.wav",
+      "duration_ms": null,
+      "dynamic": false,
+      "slots": []
+    },
+    {
+      "cue_id": "q_three_shots",
+      "kind": "qa",
+      "text": "Не больше трёх выстрелов подряд. После третьего ход переходит.",
+      "text_sha256": "19246e8ec595f2546120db15c7501e1158b4c568391d3e28c5a3c2668db80ad8",
+      "audio": "audio/orion/q_three_shots.wav",
+      "duration_ms": null,
+      "dynamic": false,
+      "slots": []
+    },
+    {
+      "cue_id": "q_final",
+      "kind": "qa",
+      "text": "Пятый этап. Две команды, один клинический кейс, счёт с нуля.",
+      "text_sha256": "b5a80022bfe3c646f805fba3062e5dd61e18009106d95631583bb7bd411a9240",
+      "audio": "audio/orion/q_final.wav",
+      "duration_ms": null,
+      "dynamic": false,
+      "slots": []
+    },
+    {
+      "cue_id": "q_dispute",
+      "kind": "qa",
+      "text": "Спорные ответы отдаются экспертной комиссии. Решение жюри окончательное.",
+      "text_sha256": "1db72b110e270a21d4780b5013cff68be0b725e3e5b7f4d952ac6b9efdc53e84",
+      "audio": "audio/orion/q_dispute.wav",
+      "duration_ms": null,
+      "dynamic": false,
+      "slots": []
+    },
+    {
+      "cue_id": "q_who_is_orion",
+      "kind": "qa",
+      "text": "Я — Орион, бортовой интеллект экспедиции. Веду вечер и храню архив.",
+      "text_sha256": "0e238fde2daffb09ecb9b219026cf1172314c8d59b049bce89da0b5fb0cb91dd",
+      "audio": "audio/orion/q_who_is_orion.wav",
+      "duration_ms": null,
+      "dynamic": false,
+      "slots": []
+    },
+    {
+      "cue_id": "q_expedition",
+      "kind": "qa",
+      "text": "Это рамка вечера: архив вскрыт, внутри четыре папки, за ними — экспедиция и её последний сектор.",
+      "text_sha256": "a496cccf309319d56ae710903fac3792415bc14714e8f153cb497a65ae4a82d5",
+      "audio": "audio/orion/q_expedition.wav",
+      "duration_ms": null,
+      "dynamic": false,
+      "slots": []
+    },
+    {
+      "cue_id": "q_pavlov",
+      "kind": "qa",
+      "text": "В 1904 году — за физиологию пищеварения.",
+      "text_sha256": "7501777d6f84e139b78de6f4a0781e9f8521675f93647077506dddac2e922985",
+      "audio": "audio/orion/q_pavlov.wav",
+      "duration_ms": null,
+      "dynamic": false,
+      "slots": []
+    },
+    {
+      "cue_id": "q_mechnikov",
+      "kind": "qa",
+      "text": "С Паулем Эрлихом, в 1908 году.",
+      "text_sha256": "c1ba421e2f9d5016a7bf56bc15e63ebb3526450d0bca3f4171f61a906bc26343",
+      "audio": "audio/orion/q_mechnikov.wav",
+      "duration_ms": null,
+      "dynamic": false,
+      "slots": []
+    },
+    {
+      "cue_id": "q_pirogov",
+      "kind": "qa",
+      "text": "В мире — Уильям Мортон, 1846. Пирогов первым применил наркоз в полевых условиях, в 1847.",
+      "text_sha256": "79e05cf7845dda46a671f349534e69bbe6a89d6bd7730482c863712be3f94983",
+      "audio": "audio/orion/q_pirogov.wav",
+      "duration_ms": null,
+      "dynamic": false,
+      "slots": []
+    },
+    {
+      "cue_id": "q_parabiosis",
+      "kind": "qa",
+      "text": "Николай Евгеньевич Введенский.",
+      "text_sha256": "a1ac1ebbbd86afba2783146a932076b24547fd2b7685f9159f6b3383b5573a6e",
+      "audio": "audio/orion/q_parabiosis.wav",
+      "duration_ms": null,
+      "dynamic": false,
+      "slots": []
+    },
+    {
+      "cue_id": "q_anichkov",
+      "kind": "qa",
+      "text": "Николай Николаевич Аничков.",
+      "text_sha256": "846161d453926fb2193db81ac71b8aa00ccef53ad378be228207b77142923805",
+      "audio": "audio/orion/q_anichkov.wav",
+      "duration_ms": null,
+      "dynamic": false,
+      "slots": []
+    },
+    {
+      "cue_id": "q_botkin",
+      "kind": "qa",
+      "text": "Так исторически называли вирусный гепатит — Боткин обосновал инфекционную природу катаральной желтухи.",
+      "text_sha256": "9f5b97d3d72343f935b3a02d4e1cb8b5bf4e44aa5a4544cd07ce7c2c1517dfdf",
+      "audio": "audio/orion/q_botkin.wav",
+      "duration_ms": null,
+      "dynamic": false,
+      "slots": []
+    },
+    {
+      "cue_id": "q_starling",
+      "kind": "qa",
+      "text": "Баланс гидростатического и онкотического давления на концах капилляра: фильтрация против реабсорбции.",
+      "text_sha256": "1bfe77125d19f32b1ea195715fd6732fb68da03e9debd0c9f725436397952e8a",
+      "audio": "audio/orion/q_starling.wav",
+      "duration_ms": null,
+      "dynamic": false,
+      "slots": []
+    },
+    {
+      "cue_id": "q_tetany",
+      "kind": "qa",
+      "text": "Повышенная нервно-мышечная возбудимость при низком ионизированном кальции; может быть карпопедальный спазм.",
+      "text_sha256": "d66300115adf727f58de5faea92993d4c65af6549cb90c7e5ea0f16e7f6d2f04",
+      "audio": "audio/orion/q_tetany.wav",
+      "duration_ms": null,
+      "dynamic": false,
+      "slots": []
+    },
+    {
+      "cue_id": "q_methemoglobin",
+      "kind": "qa",
+      "text": "Накопление метгемоглобина с Fe³⁺, который не переносит кислород; кровь тёмная, пульсоксиметрия обманчива.",
+      "text_sha256": "bd6feab526b360eb83b7995f3df0a4847f6fc9ab167dd520549d3a047d9f47af",
+      "audio": "audio/orion/q_methemoglobin.wav",
+      "duration_ms": null,
+      "dynamic": false,
+      "slots": []
+    },
+    {
+      "cue_id": "q_acromegaly",
+      "kind": "qa",
+      "text": "Избыток СТГ и ИФР-1 после закрытия зон роста: растут кисти, стопы, лицо и внутренние органы.",
+      "text_sha256": "9169a8f12fa701143407b2f45e6a58234ab840def767361320b6af464c3bbed6",
+      "audio": "audio/orion/q_acromegaly.wav",
+      "duration_ms": null,
+      "dynamic": false,
+      "slots": []
+    },
+    {
+      "cue_id": "q_anaphylaxis",
+      "kind": "qa",
+      "text": "Острая системная IgE-опосредованная реакция с падением давления, отёком и бронхоспазмом.",
+      "text_sha256": "50024091222d24780d8cb7e9c5a8f076e3895f0a9dfd2a0b5251823fc362a022",
+      "audio": "audio/orion/q_anaphylaxis.wav",
+      "duration_ms": null,
+      "dynamic": false,
+      "slots": []
+    },
+    {
+      "cue_id": "q_neglect",
+      "kind": "qa",
+      "text": "Игнорирование половины пространства и тела при сохранной чувствительности и движениях.",
+      "text_sha256": "494cf0351a60e335f33a2e432fd5a08e9aa602c0911841ea54bdc75e86304fc0",
+      "audio": "audio/orion/q_neglect.wav",
+      "duration_ms": null,
+      "dynamic": false,
+      "slots": []
+    },
+    {
+      "cue_id": "q_wernicke",
+      "kind": "qa",
+      "text": "Утрата понимания речи при сохранном слухе и беглой, но бессмысленной собственной речи.",
+      "text_sha256": "40f9e38866bd48e85bf526025ef9783f54f1cfd14444a5da9e63b8ada4cef6c9",
+      "audio": "audio/orion/q_wernicke.wav",
+      "duration_ms": null,
+      "dynamic": false,
+      "slots": []
+    },
+    {
+      "cue_id": "q_dic",
+      "kind": "qa",
+      "text": "Генерализованная активация свёртывания с потреблением факторов и тромбоцитов, микротромбозами и кровоточивостью.",
+      "text_sha256": "e17ae6605dd94f6d5139f538a9dcf2fef3bc50cd19311a521e8ffbb8047d3f83",
+      "audio": "audio/orion/q_dic.wav",
+      "duration_ms": null,
+      "dynamic": false,
+      "slots": []
+    },
+    {
+      "cue_id": "q_lethal_triad",
+      "kind": "qa",
+      "text": "Гипотермия, ацидоз и коагулопатия — три звена, которые усиливают друг друга.",
+      "text_sha256": "67d0381df0546ab5255175c6a57cb470988b5a555caaea25065c74caa37a6837",
+      "audio": "audio/orion/q_lethal_triad.wav",
+      "duration_ms": null,
+      "dynamic": false,
+      "slots": []
+    },
+    {
+      "cue_id": "q_damage_control",
+      "kind": "qa",
+      "text": "Быстрый гемостаз, гемостатическая трансфузия, согревание и коррекция ацидоза; допустимая гипотензия.",
+      "text_sha256": "693cd5e86118602d6e9300bf3f29ae9291f8da4c5c218c46e27b46ca9f6476ae",
+      "audio": "audio/orion/q_damage_control.wav",
+      "duration_ms": null,
+      "dynamic": false,
+      "slots": []
+    },
+    {
+      "cue_id": "q_rhabdomyolysis",
+      "kind": "qa",
+      "text": "Разрушение мышц с выходом миоглобина; тёмная моча, риск ОПП и гиперкалиемии.",
+      "text_sha256": "1c33dc8a98a17ea223b8b981b124643397058d6e767b6650b9d9c9417f15a17d",
+      "audio": "audio/orion/q_rhabdomyolysis.wav",
+      "duration_ms": null,
+      "dynamic": false,
+      "slots": []
+    },
+    {
+      "cue_id": "fb_default",
+      "kind": "fallback",
+      "text": "К сожалению, я не могу ответить на ваш запрос. Обратитесь к экспертной комиссии или к организаторам олимпиады.",
+      "text_sha256": "7a6191a9c3196780addfcaae38e4a60a2630398cce60ae1d68f979b0fb9dd677",
+      "audio": "audio/orion/fb_default.wav",
+      "duration_ms": null,
+      "dynamic": false,
+      "slots": []
+    },
+    {
+      "cue_id": "fb_task",
+      "kind": "fallback",
+      "text": "Я не выдаю ответы на задания. Этот вопрос — к экспертной комиссии.",
+      "text_sha256": "16098069e3e8d89b614cb1c96766bed9dbf6832507bfe4e90edd89ba658feef5",
+      "audio": "audio/orion/fb_task.wav",
+      "duration_ms": null,
+      "dynamic": false,
+      "slots": []
+    },
+    {
+      "cue_id": "fb_medical",
+      "kind": "fallback",
+      "text": "Я не консультирую по диагностике и лечению. Это учебное мероприятие; за медицинской помощью обратитесь к врачу.",
+      "text_sha256": "3aeaafa5efb230e4d95ab0299217bf6525de4e9a9a605091de3e469b70bbc414",
+      "audio": "audio/orion/fb_medical.wav",
+      "duration_ms": null,
+      "dynamic": false,
+      "slots": []
+    },
+    {
+      "cue_id": "fb_personal",
+      "kind": "fallback",
+      "text": "Я не обсуждаю личные данные. Обратитесь к организаторам олимпиады.",
+      "text_sha256": "a2b681fc400a1ff760fa73afc840e18675fa4ff1191552cd8fb82a37ac361a9b",
+      "audio": "audio/orion/fb_personal.wav",
+      "duration_ms": null,
+      "dynamic": false,
+      "slots": []
+    },
+    {
+      "cue_id": "fb_politics",
+      "kind": "fallback",
+      "text": "Я не комментирую эту тему. Это вопрос к экспертной комиссии или организаторам.",
+      "text_sha256": "499527a167a6296ec1b3710bcb1c3463837c9659e4491228f110dd0ab4450972",
+      "audio": "audio/orion/fb_politics.wav",
+      "duration_ms": null,
+      "dynamic": false,
+      "slots": []
+    },
+    {
+      "cue_id": "fb_unclear",
+      "kind": "fallback",
+      "text": "Не расслышал. Повторите, пожалуйста, короче.",
+      "text_sha256": "a37df5ff6a9640cab53d560087765ad7c2b6fd14b3dbbcc59f89168260886656",
+      "audio": "audio/orion/fb_unclear.wav",
+      "duration_ms": null,
+      "dynamic": false,
+      "slots": []
+    }
+  ]
+}
